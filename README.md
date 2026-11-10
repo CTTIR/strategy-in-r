@@ -14,7 +14,7 @@ A free, open-source book by **Raban Heller**.
 
 - 📄 [Whole book (PDF)](https://cttir.github.io/strategy-in-r/strategy-in-r.pdf)
 - 📚 [EPUB](https://cttir.github.io/strategy-in-r/strategy-in-r.epub)
-- 📑 Per-chapter PDFs: available outputs appear in each chapter’s download sidebar.
+- 📑 Per-chapter PDF and EPUB: offered below each chapter’s title on the website.
 
 ## What this book covers
 
@@ -87,3 +87,22 @@ The prose of this book is licensed under [CC BY 4.0](https://creativecommons.org
 ## Contributing
 
 Issues and PRs welcome. Please see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Validate a release build
+
+Use Python 3 with `pypdf`, the book’s R dependencies, Pandoc and XeLaTeX.
+Refresh the page notes before rendering; their dates follow source revisions,
+not the day the site is built. Then validate the actual downloadable artifacts:
+
+```sh
+python3 scripts/update-page-provenance.py
+Rscript -e 'bookdown::render_book("index.Rmd", output_format = "all")'
+python3 scripts/finalize-book.py
+python3 scripts/check-book.py
+```
+
+The final check fails on missing author/date notes, broken local links or anchors,
+missing or unreadable whole-book PDF/EPUB files, and LaTeX sources left in `docs/`
+(delete `docs/*.tex` first; the LaTeX file is a build intermediate). CI then builds
+and checks the chapter PDF and EPUB downloads in `docs/downloads/chapters/` with
+`scripts/build-downloads-ci.sh`.
