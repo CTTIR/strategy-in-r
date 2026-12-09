@@ -10,7 +10,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    # Pinned: renv.lock targets R 4.5.1; ubuntu-latest moved to 26.04 / R 4.6.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
         with:
@@ -20,9 +21,20 @@ jobs:
 
       - uses: r-lib/actions/setup-r@v2
         with:
+          r-version: renv
           use-public-rspm: true
 
+      # ubuntu-latest (26.04) no longer ships the headers that textshaping and ragg need.
+      - name: Install system libraries for text shaping and graphics
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libharfbuzz-dev libfribidi-dev libfreetype6-dev libfontconfig1-dev libpng-dev libtiff-dev libjpeg-dev
+
+      # Install straight into the library: with staged installs on the fresh
+      # 26.04 cache, haven did not see the readr installed just before it.
       - uses: r-lib/actions/setup-renv@v2
+        env:
+          RENV_CONFIG_INSTALL_TRANSACTIONAL: "FALSE"
 
       - uses: r-lib/actions/setup-tinytex@v2
 
