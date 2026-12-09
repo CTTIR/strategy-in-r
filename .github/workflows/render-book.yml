@@ -22,6 +22,12 @@ jobs:
         with:
           use-public-rspm: true
 
+      # ubuntu-latest (26.04) no longer ships the headers that textshaping and ragg need.
+      - name: Install system libraries for text shaping and graphics
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libharfbuzz-dev libfribidi-dev libfreetype6-dev libfontconfig1-dev libpng-dev libtiff-dev libjpeg-dev
+
       - uses: r-lib/actions/setup-renv@v2
 
       - uses: r-lib/actions/setup-tinytex@v2
