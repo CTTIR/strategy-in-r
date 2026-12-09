@@ -190,7 +190,7 @@ cat(sprintf("  Loop-based:  %.3f s (sd: %.3f)\n", time_loop$mean, time_loop$sd))
 ```
 
 ```
-#>   Loop-based:  0.175 s (sd: 0.018)
+#>   Loop-based:  0.245 s (sd: 0.019)
 ```
 
 ``` r
@@ -198,7 +198,7 @@ cat(sprintf("  Vectorized:  %.3f s (sd: %.3f)\n", time_vec$mean, time_vec$sd))
 ```
 
 ```
-#>   Vectorized:  0.012 s (sd: 0.008)
+#>   Vectorized:  0.014 s (sd: 0.010)
 ```
 
 ``` r
@@ -206,7 +206,7 @@ cat(sprintf("  Speedup:     %.1fx\n", time_loop$mean / time_vec$mean))
 ```
 
 ```
-#>   Speedup:     14.6x
+#>   Speedup:     17.0x
 ```
 
 ### Verifying correctness
@@ -356,7 +356,7 @@ cat(sprintf("  Total elapsed time: %.3f s\n", t_full["elapsed"]))
 ```
 
 ```
-#>   Total elapsed time: 0.119 s
+#>   Total elapsed time: 0.166 s
 ```
 
 ``` r
@@ -395,7 +395,7 @@ cat(sprintf("  Vectorized time:  %.3f s\n", t_vec["elapsed"]))
 ```
 
 ```
-#>   Vectorized time:  0.005 s
+#>   Vectorized time:  0.006 s
 ```
 
 ``` r
@@ -403,7 +403,7 @@ cat(sprintf("  Loop-based time:  %.3f s\n", t_full["elapsed"]))
 ```
 
 ```
-#>   Loop-based time:  0.119 s
+#>   Loop-based time:  0.166 s
 ```
 
 ``` r
@@ -411,7 +411,7 @@ cat(sprintf("  Speedup:          %.1fx\n", t_full["elapsed"] / t_vec["elapsed"])
 ```
 
 ```
-#>   Speedup:          23.8x
+#>   Speedup:          27.7x
 ```
 
 ### Step 3: Memory pre-allocation matters
@@ -474,10 +474,10 @@ for (i in seq_len(nrow(prealloc_df))) {
 ```
 
 ```
-#>   1,000     0.0030    0.0030      1x
-#>   5,000     0.0140    0.0000      Infx
-#>   10,000    0.0540    0.0010      54x
-#>   20,000    0.2030    0.0000      Infx
+#>   1,000     0.0040    0.0030      1x
+#>   5,000     0.0290    0.0000      Infx
+#>   10,000    0.1130    0.0010      113x
+#>   20,000    0.4460    0.0010      446x
 ```
 
 The growing vector copies the entire vector on each append, producing $O(n^2)$ total work. Pre-allocation is $O(n)$.
