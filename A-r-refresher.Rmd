@@ -327,3 +327,25 @@ strategy_names["C"]
 set.seed(42)
 sample(1:100, 5)
 ```
+
+## A small audit of a payoff matrix
+
+Suppose a row player receives four points for matching the left action, two for matching the right action and zero otherwise. The opponent chooses left with probability one quarter. Before opening R, write down the two payoffs you expect. The first row should earn one point and the second should earn one and a half. A calculation this small gives you an independent check on the orientation of a much larger game.
+
+```{r refresher-payoff-audit}
+U <- matrix(c(4, 0, 0, 2), nrow = 2, byrow = TRUE,
+            dimnames = list(c("up", "down"), c("left", "right")))
+belief <- c(right = 3/4, left = 1/4)
+stopifnot(setequal(names(belief), colnames(U)),
+          !anyDuplicated(names(belief)), all(belief >= 0),
+          isTRUE(all.equal(sum(belief), 1)))
+expected <- drop(U %*% belief[colnames(U)])
+stopifnot(isTRUE(all.equal(expected, c(up = 1, down = 1.5))))
+names(expected)[expected == max(expected)]
+```
+
+The example deliberately gives the probabilities in the opposite order from the columns. Matrix multiplication uses position. The names printed beside the probabilities help a person read them, but the multiplication itself will happily pair the first probability with the first column. The subscript puts the beliefs in the order that the matrix requires. Omitting it reverses the preferred action without raising an error.
+
+Try changing the belief to one third on the left and two thirds on the right. Both rows now earn the same expected payoff. The last line can return two names, which matters when a later step enumerates all best replies. For values obtained by a long numerical calculation, decide what difference is negligible on the scale of the payoffs and compare the gap to that tolerance.
+
+Finally, swap the columns of the matrix while keeping their names attached. Running the named calculation again should leave the answer unchanged. This check is useful after a join or a reshape, where alphabetical order can silently replace the order chosen when the game was written down.

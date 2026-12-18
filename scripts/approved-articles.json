@@ -1,0 +1,316 @@
+{
+  "site": "https://cttir.github.io/strategy-in-r/",
+  "imprint": "impressum.html",
+  "links": [
+    "https://cttir.github.io/strategy-in-r/impressum.html",
+    "https://cttir.github.io/website/impressum/",
+    "https://cttir.github.io/website/datenschutz/",
+    "https://cttir.github.io/strategy-in-r/impressum.html#vg-wort"
+  ],
+  "articles": {
+    "read-sec-custom-solvers-implementation-in-r-8.html": {
+      "characters": 3007,
+      "sha256": "c25c4535c512cb10c54364d5f93fb4d43b7b12322525c3f31a8777422c28281d",
+      "image_sha256": "3b8cb04ee4d789b2af5db985b3d094359c4f7fc908ca8a87a624651525cd1999"
+    },
+    "read-sec-custom-solvers-learning-objectives-13.html": {
+      "characters": 2773,
+      "sha256": "e81c131c850c37de489ab28e745173d9044baf939d92e7ad5c0a2bce1206dc3f",
+      "image_sha256": "bfe031aba235c043c6cd25905db1466b4e0766f1c7a81292f7e9587c915ea2de"
+    },
+    "read-sec-extensive-form-implementation-in-r-3.html": {
+      "characters": 2100,
+      "sha256": "2c91cf10bd6a4aded18a114835fb991fe802d2f82a7d3b8ccc91363cb82e2d06",
+      "image_sha256": "bae78e875800b51bf9872582150640b15bc581a82a8bc76e02f84c9efefaa8da"
+    },
+    "read-sec-extensive-form-learning-objectives-4.html": {
+      "characters": 3552,
+      "sha256": "553d22d219d1320c6c5ed67d197d91ce5e2129ef7320fa942adcb0c7fa7d54f9",
+      "image_sha256": "14be40db8efe35567f35d70d4483e1d065b53d91c104eb84bfbe26150a006448"
+    },
+    "read-sec-gtree-package-learning-objectives-11.html": {
+      "characters": 3931,
+      "sha256": "640fc188014a45c95e6c3100f496594800f8f0aa7a697e1d39208d411103ef7e",
+      "image_sha256": "cb1a8580880f75589c357d3941f90d829f8e13ae3d50cddd777afdaef38c99e1"
+    },
+    "read-sec-gtree-package-sec-gtree-implementation.html": {
+      "characters": 2615,
+      "sha256": "5809d670361811c8e18e1750fcea89b4a61885365876c3f8e157e6c50ac14767",
+      "image_sha256": "3a5cfec0aae6beefeeab63c613f2b59cd78a3e018958e4d9d35a0ce4f7cb52c2"
+    },
+    "read-sec-nashpy-reticulate-learning-objectives-12.html": {
+      "characters": 3488,
+      "sha256": "7d7257523528b263012926a5ed2d938e65204c5aed150643cb8b3d206ed55376",
+      "image_sha256": "d1504bd37e6e91de37239a94fba6f7b7f2b87728d4b684725947ec372d967da2"
+    },
+    "read-sec-nashpy-reticulate-sec-nashpy-implementation.html": {
+      "characters": 2002,
+      "sha256": "b2e560a996327b8dc032c424e689f50115dc3cc54cd65c1a98012f8bdeba96fc",
+      "image_sha256": "a2687d1533af66631cd18bf0622e0d3535b62479730b51e392570e08dd029e80"
+    },
+    "read-sec-solutions-chapter-1-what-is-a-game.html": {
+      "characters": 3261,
+      "sha256": "84cd74449defad950cedb7a48b1824f742ce73c2f35d70f71bd4cba122cc40ae",
+      "image_sha256": "c8e129c7d3446bcecb099e2eddce59a5b2b619311d04706e162ffed5e3c8ca5e"
+    },
+    "read-sec-solutions-chapter-5-extensive-form-games.html": {
+      "characters": 3381,
+      "sha256": "e318e55dbc163d5ade3e7280b3ed1e98d371b248b010c177a8547b9150b418ef",
+      "image_sha256": "d1813b95e2690677b6081912d56013d9f31b10ff1e28e503592cbe322cbdb27c"
+    },
+    "read-sec-solutions-chapter-8-cooperative-game-theory.html": {
+      "characters": 3354,
+      "sha256": "f9848bdc6efc624eb91637586d9889d5aee27c46f64ddbc29a1a2ea8e2993f6c",
+      "image_sha256": "07dc559a11dd48dbbc0c9632afed0971e4630bc8f282364264fe18265962d34f"
+    },
+    "sec-agent-based-models.html": {
+      "characters": 2984,
+      "sha256": "3b61e1c36f959a42ecabfb3bea40fb38b99a929befbb90296a5ebd31da88cd60",
+      "image_sha256": "7964d2d2bead36d9d4f3a36dbecc01f275ec90e3d119e1af6ad3b2c4cb843445"
+    },
+    "sec-ai-alignment.html": {
+      "characters": 2657,
+      "sha256": "c678513f316245fde884adccc63a054c45fdc4a1b03d86e9c9f02fda43926818",
+      "image_sha256": "b8395f5190d18c6c72406f1572ae9b939b03e4e82dd9699404f43e41b68b4324"
+    },
+    "sec-auctions.html": {
+      "characters": 4335,
+      "sha256": "b5ff231beed577c8a4ade7759922e4f67a5e7e75caa7a14d21591e85c9d72e67",
+      "image_sha256": "c4753bb9d0afdf00dc431c0d2b3e2242ec35d9d30f85de54a80b219d45062074"
+    },
+    "sec-axelrod-tournament.html": {
+      "characters": 2498,
+      "sha256": "3ba83720e713474588ea6750c00a6fdee5eca30cc76794caa0f364bd23458d53",
+      "image_sha256": "88b819be69a7cc89c8caf92273068ba8ae14d812a6f5bbabe97ba6ba57663bcf"
+    },
+    "sec-bargaining.html": {
+      "characters": 2548,
+      "sha256": "1e0129a14ef96faa2a6e1b5841129e79d283821908d2016bfa11b6f0fa926cbc",
+      "image_sha256": "dc9a2d3305d0980fe160cf0e172965b24a971153c0777182a046fc7f8bdd8bb3"
+    },
+    "sec-bayesian-games.html": {
+      "characters": 4293,
+      "sha256": "620ca677cbc57938d97f1c57726633093f73c8965335a10ee92115609a0622b8",
+      "image_sha256": "4e561bf408ecd8dee31f3676d5f2df0ddaf843169afc8483cda81703bd5b2fe2"
+    },
+    "sec-case-studies.html": {
+      "characters": 2990,
+      "sha256": "1de564deaa8e6268ffde79a20b1e147ba1f4bbe43fa9d8ca4573578465f4365e",
+      "image_sha256": "bdf23432012b9082b12cd0fec789b30d80cc85e2698ab6eb73d1be13d9a9f0c2"
+    },
+    "sec-cfr.html": {
+      "characters": 2723,
+      "sha256": "e61936704a02ab09416abdd80f8d234464c16cdc3ca7981322611ad01fac17d9",
+      "image_sha256": "f210314af39d6465d6af65f809cd8b23edc5312a4fcbb21510a0f0dedbf02039"
+    },
+    "sec-conflict-cooperation.html": {
+      "characters": 3017,
+      "sha256": "49997289d181dca50fc0562560852eb6ead9bcdf4e32ed4e64032d46c902f6ea",
+      "image_sha256": "48c1d88284417bedaf29a744cc3870e17934da5b5f7f407f9d7f8f3ab00cc91b"
+    },
+    "sec-cooperative-ai.html": {
+      "characters": 2501,
+      "sha256": "47a46fc9ddf42842c83c75add0d96068c252f9f77524728f0845c63b84a861a7",
+      "image_sha256": "189b0e5476462d215d0ea5182f0863a5a326fec877df7f1f0ff552e6d2aa000d"
+    },
+    "sec-cooperative-gt.html": {
+      "characters": 4148,
+      "sha256": "30989aed89a1ad42722ba65e95e9f19d20a22e9c6337b68053e875c5daea738b",
+      "image_sha256": "db88a5cef6e6f77c59ac9ce9955f0b37ebd9cddafad9230d156b3f2959aea01d"
+    },
+    "sec-coopgame-package.html": {
+      "characters": 2947,
+      "sha256": "2f228f70952afb1738e3bab1b7eed76b250c104d56bde896db821464b1203dfb",
+      "image_sha256": "af3d215e708b0b9d2b57017749ea5912ca8942c6c3a05f067360f88872ff64e2"
+    },
+    "sec-ess.html": {
+      "characters": 3153,
+      "sha256": "473a07921f89e1f1d50f14f95be7fe3674bd1ffb044aab8b08cb5a99f980600c",
+      "image_sha256": "442a7ef74e22d095e91cb5d2c04637c305357e90c3a19bce722ae6c5a4e61a88"
+    },
+    "sec-ethics-frameworks.html": {
+      "characters": 3797,
+      "sha256": "37e7690130d65d447878169468278f33a380320a40ae24ff231d5643169f9001",
+      "image_sha256": "1ff03a4627b982f9485fef88983a19dc6c0d50a8dbe4a9d34cc9d8386efc4794"
+    },
+    "sec-fairness-ml.html": {
+      "characters": 2673,
+      "sha256": "397a040ee0af35418ff0ca1691878bf81f14958d039c6020b9d08e1e55462170",
+      "image_sha256": "59b8731ea68d74f4220df68ced6a8783dedfa7ef458a22bdc566bade6aaa801b"
+    },
+    "sec-future.html": {
+      "characters": 2689,
+      "sha256": "ae788834d8c38b29d72d9d1b1ebc85c53fde739b03ab0ddd3c9c4b69f819a7ff",
+      "image_sha256": "300ccb41d30e7dc0e17b0bbcd0971fe48fade4a3298da79956ff1daa1b92cd4a"
+    },
+    "sec-gametheory-package.html": {
+      "characters": 3167,
+      "sha256": "b6c9bc9fd3ab509ad65767f4dd1c33e25be9515c2b1638f631d7b8cc5bb35247",
+      "image_sha256": "3fb068d1170748503af6e081ac7b40cb0f02f165f00e498a109ad47c339a7ae4"
+    },
+    "sec-gans.html": {
+      "characters": 2612,
+      "sha256": "7611d731ec510137cb9fb18a61cce327c44ea50dfb73046995f7426aea955eed",
+      "image_sha256": "e6087c88cd13d0e23912dd2d0e60c48657635b06b31a5b90d0f81a4e9f12fdbd"
+    },
+    "sec-linear-algebra.html": {
+      "characters": 2449,
+      "sha256": "7f0291ed3ed12ef32a8737d7dabc3c0e38f5e283b9abbc8b6c713e870b05eeb7",
+      "image_sha256": "61e2f6d902e3998c6f9816ba78b77f0df31903378a172ae048da4c19d9ccd867"
+    },
+    "sec-llm-agents.html": {
+      "characters": 3131,
+      "sha256": "0081256265229e070fb36a02f7bde628fa7361f07905122a00b7c1ced0045a32",
+      "image_sha256": "51d314e3b09904033e9bdacfe0b55a1349c081ef264d328c80c24a91c50d7b20"
+    },
+    "sec-matching-markets.html": {
+      "characters": 2212,
+      "sha256": "3c4d9b4b2a9d033eb1ae398d7c191ac1df4a21b8c6f7c29f3d7d7219ef919c9e",
+      "image_sha256": "932d10305cd4e030a1d9bc02b77f57e78e29df5d3dca154b18f1f7cfc8018eb0"
+    },
+    "sec-mechanism-design.html": {
+      "characters": 2815,
+      "sha256": "d43c65a1dc037cd91fbedbe9acc91d7bf680edf9f5545446b54fb0600f550442",
+      "image_sha256": "46b7e2d98d7b79c6f88d2ae036c63a1446dbb28071cf9b2d88c3c6eb98625779"
+    },
+    "sec-mixed-strategies.html": {
+      "characters": 5099,
+      "sha256": "68363895fc10312a338aca2e5c0d2e2fbbd79b636749bdbacffc1e23d291e030",
+      "image_sha256": "a182d7d4ee28640fb20dbb7f6bba546499da8200d5024c777baf0cedbf09c22b"
+    },
+    "sec-ml-foundations.html": {
+      "characters": 3141,
+      "sha256": "e0260250961e1c4cddbb0d2e4e582eb2d46317c4c6e06d8f971b653ff4fef043",
+      "image_sha256": "fd8475d272d4490b479930b891aa9a64c25077fb81f1f8a358892c09c9f18976"
+    },
+    "sec-monte-carlo.html": {
+      "characters": 3489,
+      "sha256": "38a719925b6c4bb10ddbce0cfbbacc90f86992fef8c03f976652b44fec4eeb37",
+      "image_sha256": "d069cc2c56ea00035fc09142dfa4ddbabb6f448663886d9274c9f626809d62c2"
+    },
+    "sec-multi-agent-rl.html": {
+      "characters": 3980,
+      "sha256": "53ed6f649334dac8c6e9e798dcdf40af668424f5e9ec1e6b35849437196c2fa1",
+      "image_sha256": "60f7baae9d5fd4b1a6d10c9a5484a53e94bec5a84cee78be4b00263c8005b1e8"
+    },
+    "sec-nash-equilibrium.html": {
+      "characters": 2756,
+      "sha256": "bbc8583b91a7e01d42a4196c7af7b0584e87dbd1e5028d2af46e4cbee9b13ffb",
+      "image_sha256": "d04ce4fba283b959c26d2c56ef6c5fbd2642fe216eed8d9924fde2ee4fc67823"
+    },
+    "sec-network-games.html": {
+      "characters": 2162,
+      "sha256": "b2f275835a0bc8a3168ddcd09ebe39eb94490ac16f9dc36c987711b7895e58ff",
+      "image_sha256": "0f8477383e121ab947119e92bd35227de614bc3a420c47d939ab15c0ebd9fc41"
+    },
+    "sec-normal-form.html": {
+      "characters": 4293,
+      "sha256": "d2eac88be94a59c9bcf883ef2c14cb21acd7bac88240acd27556f71f80347c27",
+      "image_sha256": "a82b7f4a04d5cd89e3748fc249cde773a68637043ca2249ffd3c7d17262b92d9"
+    },
+    "sec-performance-rcpp.html": {
+      "characters": 2411,
+      "sha256": "fc3544d71626487ae5315eaeeebca717c57eba42a43b8918d72cbbcf8b45183f",
+      "image_sha256": "c58a36af40903dc95dd2faf1dc218dd023a5844d1f61f7662ada0a682786eaf0"
+    },
+    "sec-probability.html": {
+      "characters": 2072,
+      "sha256": "ea46f4d0b72164bcbcc3e881b39bc7f9105816d09b278f2c571c445add2fa650",
+      "image_sha256": "8c1899bd66025410355fc2001036cf7d5b05d3241d3f51a16d70723fda627997"
+    },
+    "sec-q-learning.html": {
+      "characters": 2525,
+      "sha256": "d025a348163431fffde9d90455f88f5d96faedc4148cb87280e3ee31b08d6b81",
+      "image_sha256": "0b33e74ef291881de9231a835e9d0a000ec6a89006f44388c841c6b9f7da924d"
+    },
+    "sec-r-environment.html": {
+      "characters": 5339,
+      "sha256": "d7cf81f8f2cc27cb7f35cc4936d472b468d424318d470341fcc5c43c17c38f32",
+      "image_sha256": "e475dc658f53e7b540dc5a67244d0c69b62da11f5a476a2b6d60ecb990b40d12"
+    },
+    "sec-reinforcement-learning.html": {
+      "characters": 1909,
+      "sha256": "b32a3ef44c8bba4d04215088ad7c1193b41ed86caf711ddea0d0d536e47625de",
+      "image_sha256": "b125f73bd52fe85c4a2e2cf1d7fbfc2e879a3d97b23e13b49833ddf4d83ecf5e"
+    },
+    "sec-repeated-games.html": {
+      "characters": 4857,
+      "sha256": "813771737adaa30c343bae2abf6658c49d24c8a45e8ab9f6124f16f8544bacf1",
+      "image_sha256": "3a4a4dfa0124e7aefc51fb8cc3e1f980427092064ab9b7e68ec3621c189b2f15"
+    },
+    "sec-replicator-dynamics.html": {
+      "characters": 3518,
+      "sha256": "640939b5f16271bed8bda952e0b5911419b4eda0d39920df627703e592efb2cc",
+      "image_sha256": "b6fead9ba3d1de6c59c3260622db30050ed61226f3a16f857108be8c98d8f500"
+    },
+    "sec-self-play.html": {
+      "characters": 3264,
+      "sha256": "7c547f9480901ec5cee7cf114ec3103131452680b3c15c76338a9ce1a6c0af33",
+      "image_sha256": "72ed90807c46d54d175c889118260a45462710e5800800893747dd24adbce101"
+    },
+    "sec-spatial-pd.html": {
+      "characters": 3399,
+      "sha256": "bbc8dc61da4f6d10f44131e7d7aa627fdc178d77fa194905f49c98b2413f74de",
+      "image_sha256": "fdc74d7bf6c383b3ddf2ff20675522827a732fd587525f33cee491cf20ca03bc"
+    },
+    "sec-what-is-a-game.html": {
+      "characters": 5160,
+      "sha256": "3ce5cc00370d41e93722fdf73fd30662faaae986192b9e5d906fd8bf0e627a6e",
+      "image_sha256": "7bcde12d155c73da0f3d70e9e01c535807686aef439bd26ae0c2a02c138616c5"
+    }
+  },
+  "readings": [
+    "read-sec-custom-solvers-implementation-in-r-8.html",
+    "read-sec-custom-solvers-learning-objectives-13.html",
+    "read-sec-extensive-form-implementation-in-r-3.html",
+    "read-sec-extensive-form-learning-objectives-4.html",
+    "read-sec-gtree-package-learning-objectives-11.html",
+    "read-sec-gtree-package-sec-gtree-implementation.html",
+    "read-sec-nashpy-reticulate-learning-objectives-12.html",
+    "read-sec-nashpy-reticulate-sec-nashpy-implementation.html",
+    "read-sec-solutions-chapter-1-what-is-a-game.html",
+    "read-sec-solutions-chapter-5-extensive-form-games.html",
+    "read-sec-solutions-chapter-8-cooperative-game-theory.html",
+    "sec-agent-based-models.html",
+    "sec-ai-alignment.html",
+    "sec-auctions.html",
+    "sec-axelrod-tournament.html",
+    "sec-bargaining.html",
+    "sec-bayesian-games.html",
+    "sec-case-studies.html",
+    "sec-cfr.html",
+    "sec-conflict-cooperation.html",
+    "sec-cooperative-ai.html",
+    "sec-cooperative-gt.html",
+    "sec-coopgame-package.html",
+    "sec-ess.html",
+    "sec-ethics-frameworks.html",
+    "sec-fairness-ml.html",
+    "sec-future.html",
+    "sec-gametheory-package.html",
+    "sec-gans.html",
+    "sec-introduction.html",
+    "sec-linear-algebra.html",
+    "sec-llm-agents.html",
+    "sec-matching-markets.html",
+    "sec-mechanism-design.html",
+    "sec-mixed-strategies.html",
+    "sec-ml-foundations.html",
+    "sec-monte-carlo.html",
+    "sec-multi-agent-rl.html",
+    "sec-nash-equilibrium.html",
+    "sec-network-games.html",
+    "sec-normal-form.html",
+    "sec-performance-rcpp.html",
+    "sec-probability.html",
+    "sec-q-learning.html",
+    "sec-r-environment.html",
+    "sec-r-refresher.html",
+    "sec-reinforcement-learning.html",
+    "sec-repeated-games.html",
+    "sec-replicator-dynamics.html",
+    "sec-self-play.html",
+    "sec-spatial-pd.html",
+    "sec-what-is-a-game.html"
+  ]
+}
