@@ -130,6 +130,7 @@ the-computational-turn-in-game-theory
 why-r
 the-structure-of-this-book
 how-to-use-this-book-2
+a-prediction-you-can-check-by-hand
 sec-what-is-a-game
 motivation
 theory
@@ -730,6 +731,7 @@ dplyr-verbs
 pivoting
 ggplot2-layers
 useful-idioms-for-this-book
+a-small-audit-of-a-payoff-matrix
 sec-linear-algebra
 vectors-and-vector-operations
 matrices-1

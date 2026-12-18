@@ -2,7 +2,7 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-11 · Last changed: 2026-11-09*
+*R. Heller · Date: 2026-05-11 · Last changed: 2026-12-18*
 :::
 <!-- page-provenance:end -->
 
@@ -30,3 +30,11 @@ This book is provided "as is" without warranty of any kind. The author assumes n
 ## Contact {-}
 
 For corrections, suggestions, or issues: <https://github.com/CTTIR/strategy-in-r/issues>
+
+## VG WORT and your privacy {#vg-wort .unnumbered}
+
+When you open a measured article in this online book, your browser requests a one-pixel image from Verwertungsgesellschaft WORT (VG WORT). VG WORT uses the METIS count to determine remuneration for online texts. The image identifies the article. Its request sends your IP address, the time of access and browser information to VG WORT. The referring address can include the page path and query parameters, so please keep personal information out of links to this book.
+
+VG WORT describes the use of a session cookie to detect repeated requests and prevent misuse. You can restrict cookies or block the image in your browser and still read the text. Reading a downloaded PDF or EPUB does not load the counting image.
+
+The [privacy notice for this site](https://cttir.github.io/website/datenschutz/#z%C3%A4hlpixel-der-vg-wort) explains the legitimate interest in collecting copyright remuneration, the legal basis, your rights and how to contact the operator. See also [VG WORT’s privacy information](https://www.vgwort.de/datenschutz).

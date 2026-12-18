@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>A R Refresher | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  A concise refresher on R fundamentals for readers who need a quick review. This appendix provides a quick reference for the R features used..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-18  A concise refresher on R fundamentals for readers who need a quick review. This appendix provides a quick reference for the R features used..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="A R Refresher | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-r-refresher.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  A concise refresher on R fundamentals for readers who need a quick review. This appendix provides a quick reference for the R features used..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-18  A concise refresher on R fundamentals for readers who need a quick review. This appendix provides a quick reference for the R features used..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="A R Refresher | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  A concise refresher on R fundamentals for readers who need a quick review. This appendix provides a quick reference for the R features used..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-18  A concise refresher on R fundamentals for readers who need a quick review. This appendix provides a quick reference for the R features used..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,7 +180,7 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-r-refresher.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-r-refresher.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-18</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
@@ -643,6 +643,26 @@ Figure A.1: Payoffs across six rounds of a repeated game.
 <span><span class="fu"><a href="https://rdrr.io/r/base/sample.html">sample</a></span><span class="op">(</span><span class="fl">1</span><span class="op">:</span><span class="fl">100</span>, <span class="fl">5</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] 49 65 25 74 18</code></pre>
 </div>
+<div class="section level2" id="a-small-audit-of-a-payoff-matrix" number="43.6">
+<h2>
+<span class="header-section-number">A.6</span> A small audit of a payoff matrix<a aria-label="anchor" class="anchor" href="#a-small-audit-of-a-payoff-matrix"><i class="fas fa-link"></i></a>
+</h2>
+<p>Suppose a row player receives four points for matching the left action, two for matching the right action and zero otherwise. The opponent chooses left with probability one quarter. Before opening R, write down the two payoffs you expect. The first row should earn one point and the second should earn one and a half. A calculation this small gives you an independent check on the orientation of a much larger game.</p>
+<div class="sourceCode" id="cb1297"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="va">U</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">0</span>, <span class="fl">0</span>, <span class="fl">2</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span>,</span>
+<span>            dimnames <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/list.html">list</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="st">"up"</span>, <span class="st">"down"</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="st">"left"</span>, <span class="st">"right"</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="va">belief</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span>right <span class="op">=</span> <span class="fl">3</span><span class="op">/</span><span class="fl">4</span>, left <span class="op">=</span> <span class="fl">1</span><span class="op">/</span><span class="fl">4</span><span class="op">)</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/base/stopifnot.html">stopifnot</a></span><span class="op">(</span><span class="fu"><a href="https://generics.r-lib.org/reference/setops.html">setequal</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/names.html">names</a></span><span class="op">(</span><span class="va">belief</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/colnames.html">colnames</a></span><span class="op">(</span><span class="va">U</span><span class="op">)</span><span class="op">)</span>,</span>
+<span>          <span class="op">!</span><span class="fu"><a href="https://rdrr.io/r/base/duplicated.html">anyDuplicated</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/names.html">names</a></span><span class="op">(</span><span class="va">belief</span><span class="op">)</span><span class="op">)</span>, <span class="fu"><a href="https://rdrr.io/r/base/all.html">all</a></span><span class="op">(</span><span class="va">belief</span> <span class="op">&gt;=</span> <span class="fl">0</span><span class="op">)</span>,</span>
+<span>          <span class="fu"><a href="https://rdrr.io/r/base/Logic.html">isTRUE</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/all.equal.html">all.equal</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sum.html">sum</a></span><span class="op">(</span><span class="va">belief</span><span class="op">)</span>, <span class="fl">1</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="va">expected</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/drop.html">drop</a></span><span class="op">(</span><span class="va">U</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="va">belief</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/colnames.html">colnames</a></span><span class="op">(</span><span class="va">U</span><span class="op">)</span><span class="op">]</span><span class="op">)</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/base/stopifnot.html">stopifnot</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/Logic.html">isTRUE</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/all.equal.html">all.equal</a></span><span class="op">(</span><span class="va">expected</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span>up <span class="op">=</span> <span class="fl">1</span>, down <span class="op">=</span> <span class="fl">1.5</span><span class="op">)</span><span class="op">)</span><span class="op">)</span><span class="op">)</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/base/names.html">names</a></span><span class="op">(</span><span class="va">expected</span><span class="op">)</span><span class="op">[</span><span class="va">expected</span> <span class="op">==</span> <span class="fu"><a href="https://rdrr.io/r/base/Extremes.html">max</a></span><span class="op">(</span><span class="va">expected</span><span class="op">)</span><span class="op">]</span></span></code></pre></div>
+<pre><code>#&gt; [1] "down"</code></pre>
+<p>The example deliberately gives the probabilities in the opposite order from the columns. Matrix multiplication uses position. The names printed beside the probabilities help a person read them, but the multiplication itself will happily pair the first probability with the first column. The subscript puts the beliefs in the order that the matrix requires. Omitting it reverses the preferred action without raising an error.</p>
+<p>Try changing the belief to one third on the left and two thirds on the right. Both rows now earn the same expected payoff. The last line can return two names, which matters when a later step enumerates all best replies. For values obtained by a long numerical calculation, decide what difference is negligible on the scale of the payoffs and compare the gap to that tolerance.</p>
+<p>Finally, swap the columns of the matrix while keeping their names attached. Running the named calculation again should leave the answer unchanged. This check is useful after a join or a reshape, where alphabetical order can silently replace the order chosen when the game was written down.</p>
+</div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
 <style>
@@ -823,7 +843,7 @@ Figure A.1: Payoffs across six rounds of a repeated game.
 <!-- verified-downloads:start -->
 
 <!-- verified-downloads:end -->
-</main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
+<nav aria-label="Publication information" class="publication-links"><p><a href="https://cttir.github.io/strategy-in-r/impressum.html">Book imprint</a> · <a href="https://cttir.github.io/website/impressum/">Legal notice (German)</a> · <a href="https://cttir.github.io/website/datenschutz/">Privacy policy (German)</a> · <a href="https://cttir.github.io/strategy-in-r/impressum.html#vg-wort">VG WORT and privacy</a></p></nav></main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
 <nav aria-label="On this page" data-toggle="toc" id="toc"><h2>On this page</h2>
 <ul class="nav navbar-nav">
 <li><a class="nav-link" href="#sec-r-refresher"><span class="header-section-number">A</span> R Refresher</a></li>
@@ -858,6 +878,7 @@ Figure A.1: Payoffs across six rounds of a repeated game.
 </ul>
 </li>
 <li><a class="nav-link" href="#useful-idioms-for-this-book"><span class="header-section-number">A.5</span> Useful idioms for this book</a></li>
+<li><a class="nav-link" href="#a-small-audit-of-a-payoff-matrix"><span class="header-section-number">A.6</span> A small audit of a payoff matrix</a></li>
 </ul>
 <div class="book-extra">
 <ul class="list-unstyled">

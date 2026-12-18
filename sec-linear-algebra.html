@@ -174,7 +174,7 @@
 </div>
 </nav>
 </div>
-</header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><div class="section level1" id="sec-linear-algebra" number="44">
+</header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><img src="https://vg09.met.vgwort.de/na/1231c31aebd0475abdf86ad4d54fc290" width="1" height="1" alt="" loading="eager" referrerpolicy="no-referrer-when-downgrade"><div class="section level1" id="sec-linear-algebra" number="44">
 <h1>
 <span class="header-section-number">B</span> Linear Algebra Essentials<a aria-label="anchor" class="anchor" href="#sec-linear-algebra"><i class="fas fa-link"></i></a>
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-linear-algebra.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-linear-algebra.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
@@ -192,7 +192,7 @@
 <span class="header-section-number">B.1</span> Vectors and vector operations<a aria-label="anchor" class="anchor" href="#vectors-and-vector-operations"><i class="fas fa-link"></i></a>
 </h2>
 <p>A vector in <span class="math inline">\(\mathbb{R}^n\)</span> is an ordered list of <span class="math inline">\(n\)</span> real numbers. In game theory, vectors represent strategy profiles, probability distributions over actions, and payoff allocations.</p>
-<div class="sourceCode" id="cb1297"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1299"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Define vectors</span></span>
 <span><span class="va">x</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">3</span>, <span class="fl">1</span>, <span class="fl">4</span><span class="op">)</span></span>
 <span><span class="va">y</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">2</span>, <span class="fl">7</span>, <span class="fl">1</span><span class="op">)</span></span>
@@ -200,19 +200,19 @@
 <span><span class="co"># Scalar multiplication and addition</span></span>
 <span><span class="fl">2</span> <span class="op">*</span> <span class="va">x</span></span></code></pre></div>
 <pre><code>#&gt; [1] 6 2 8</code></pre>
-<div class="sourceCode" id="cb1299"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1301"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">x</span> <span class="op">+</span> <span class="va">y</span></span></code></pre></div>
 <pre><code>#&gt; [1] 5 8 5</code></pre>
-<div class="sourceCode" id="cb1301"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1303"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Dot (inner) product</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/sum.html">sum</a></span><span class="op">(</span><span class="va">x</span> <span class="op">*</span> <span class="va">y</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] 17</code></pre>
-<div class="sourceCode" id="cb1303"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1305"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Or equivalently:</span></span>
 <span><span class="va">x</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="va">y</span></span></code></pre></div>
 <pre><code>#&gt;      [,1]
 #&gt; [1,]   17</code></pre>
-<div class="sourceCode" id="cb1305"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1307"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Euclidean norm (length)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/MathFun.html">sqrt</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sum.html">sum</a></span><span class="op">(</span><span class="va">x</span><span class="op">^</span><span class="fl">2</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] 5.1</code></pre>
@@ -227,7 +227,7 @@
 <h3>
 <span class="header-section-number">B.2.1</span> Matrix arithmetic in R<a aria-label="anchor" class="anchor" href="#matrix-arithmetic-in-r"><i class="fas fa-link"></i></a>
 </h3>
-<div class="sourceCode" id="cb1307"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1309"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">A</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">3</span>, <span class="fl">0</span>, <span class="fl">5</span>, <span class="fl">1</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span><span class="va">B</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">3</span>, <span class="fl">5</span>, <span class="fl">0</span>, <span class="fl">1</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
@@ -236,18 +236,18 @@
 <pre><code>#&gt;      [,1] [,2]
 #&gt; [1,]    6    5
 #&gt; [2,]    5    2</code></pre>
-<div class="sourceCode" id="cb1309"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1311"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">A</span> <span class="op">*</span> <span class="va">B</span>  <span class="co"># Hadamard (element-wise) product</span></span></code></pre></div>
 <pre><code>#&gt;      [,1] [,2]
 #&gt; [1,]    9    0
 #&gt; [2,]    0    1</code></pre>
-<div class="sourceCode" id="cb1311"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1313"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Matrix multiplication</span></span>
 <span><span class="va">A</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="va">B</span></span></code></pre></div>
 <pre><code>#&gt;      [,1] [,2]
 #&gt; [1,]    9   15
 #&gt; [2,]   15   26</code></pre>
-<div class="sourceCode" id="cb1313"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1315"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Transpose</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/t.html">t</a></span><span class="op">(</span><span class="va">A</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;      [,1] [,2]
@@ -258,19 +258,19 @@
 <h3>
 <span class="header-section-number">B.2.2</span> Key matrix operations<a aria-label="anchor" class="anchor" href="#key-matrix-operations"><i class="fas fa-link"></i></a>
 </h3>
-<div class="sourceCode" id="cb1315"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1317"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">M</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">2</span>, <span class="fl">1</span>, <span class="fl">3</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Determinant</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/det.html">det</a></span><span class="op">(</span><span class="va">M</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] 10</code></pre>
-<div class="sourceCode" id="cb1317"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1319"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Inverse (only if det != 0)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/solve.html">solve</a></span><span class="op">(</span><span class="va">M</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;      [,1] [,2]
 #&gt; [1,]  0.3 -0.2
 #&gt; [2,] -0.1  0.4</code></pre>
-<div class="sourceCode" id="cb1319"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1321"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Verify: M %*% M^{-1} = I</span></span>
 <span><span class="va">M</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="fu"><a href="https://rdrr.io/r/base/solve.html">solve</a></span><span class="op">(</span><span class="va">M</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;                        [,1] [,2]
@@ -287,7 +287,7 @@
 <h3>
 <span class="header-section-number">B.3.1</span> Solving <span class="math inline">\(A\mathbf{x} = \mathbf{b}\)</span><a aria-label="anchor" class="anchor" href="#solving-amathbfx-mathbfb"><i class="fas fa-link"></i></a>
 </h3>
-<div class="sourceCode" id="cb1321"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1323"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># System: 2x + y = 5, x + 3y = 7</span></span>
 <span><span class="va">A</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">2</span>, <span class="fl">1</span>, <span class="fl">1</span>, <span class="fl">3</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span><span class="va">b</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">5</span>, <span class="fl">7</span><span class="op">)</span></span>
@@ -295,7 +295,7 @@
 <span><span class="va">x</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/solve.html">solve</a></span><span class="op">(</span><span class="va">A</span>, <span class="va">b</span><span class="op">)</span></span>
 <span><span class="va">x</span></span></code></pre></div>
 <pre><code>#&gt; [1] 1.6 1.8</code></pre>
-<div class="sourceCode" id="cb1323"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1325"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Verify</span></span>
 <span><span class="va">A</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="va">x</span></span></code></pre></div>
 <pre><code>#&gt;      [,1]
@@ -311,7 +311,7 @@
 a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 \]</span></p>
 <p>This is a single linear equation in <span class="math inline">\(q\)</span>. For larger games, mixed equilibria require solving systems of such equations simultaneously.</p>
-<div class="sourceCode" id="cb1325"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1327"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Prisoner's Dilemma payoffs for Player 1</span></span>
 <span><span class="co"># Row player payoffs: A[i,j]</span></span>
 <span><span class="va">A</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">3</span>, <span class="fl">0</span>, <span class="fl">5</span>, <span class="fl">1</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
@@ -335,18 +335,18 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <li>
 <strong>Markov chains</strong>: the stationary distribution is the eigenvector corresponding to eigenvalue 1.</li>
 </ul>
-<div class="sourceCode" id="cb1327"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1329"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">M</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">1</span>, <span class="fl">2</span>, <span class="fl">3</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">eig</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/eigen.html">eigen</a></span><span class="op">(</span><span class="va">M</span><span class="op">)</span></span>
 <span><span class="va">eig</span><span class="op">$</span><span class="va">values</span></span></code></pre></div>
 <pre><code>#&gt; [1] 5 2</code></pre>
-<div class="sourceCode" id="cb1329"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1331"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">eig</span><span class="op">$</span><span class="va">vectors</span></span></code></pre></div>
 <pre><code>#&gt;       [,1]   [,2]
 #&gt; [1,] 0.707 -0.447
 #&gt; [2,] 0.707  0.894</code></pre>
-<div class="sourceCode" id="cb1331"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1333"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Verify: M v = lambda v</span></span>
 <span><span class="va">lambda_1</span> <span class="op">&lt;-</span> <span class="va">eig</span><span class="op">$</span><span class="va">values</span><span class="op">[</span><span class="fl">1</span><span class="op">]</span></span>
 <span><span class="va">v_1</span> <span class="op">&lt;-</span> <span class="va">eig</span><span class="op">$</span><span class="va">vectors</span><span class="op">[</span>, <span class="fl">1</span><span class="op">]</span></span>
@@ -354,7 +354,7 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <pre><code>#&gt;      [,1]
 #&gt; [1,] 3.54
 #&gt; [2,] 3.54</code></pre>
-<div class="sourceCode" id="cb1333"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1335"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">lambda_1</span> <span class="op">*</span> <span class="va">v_1</span></span></code></pre></div>
 <pre><code>#&gt; [1] 3.54 3.54</code></pre>
 <div class="section level3" id="stability-and-the-jacobian" number="44.4.1">
@@ -362,14 +362,14 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <span class="header-section-number">B.4.1</span> Stability and the Jacobian<a aria-label="anchor" class="anchor" href="#stability-and-the-jacobian"><i class="fas fa-link"></i></a>
 </h3>
 <p>For a dynamical system <span class="math inline">\(\dot{\mathbf{x}} = f(\mathbf{x})\)</span>, a fixed point <span class="math inline">\(\mathbf{x}^*\)</span> is <strong>stable</strong> if all eigenvalues of the Jacobian matrix <span class="math inline">\(J = \partial f / \partial \mathbf{x}\)</span> evaluated at <span class="math inline">\(\mathbf{x}^*\)</span> have negative real parts.</p>
-<div class="sourceCode" id="cb1335"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1337"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Example: Jacobian at a fixed point of a 2D system</span></span>
 <span><span class="va">J</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="op">-</span><span class="fl">2</span>, <span class="fl">1</span>, <span class="fl">0</span>, <span class="op">-</span><span class="fl">3</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">eig_J</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/eigen.html">eigen</a></span><span class="op">(</span><span class="va">J</span><span class="op">)</span></span>
 <span><span class="va">eig_J</span><span class="op">$</span><span class="va">values</span></span></code></pre></div>
 <pre><code>#&gt; [1] -3 -2</code></pre>
-<div class="sourceCode" id="cb1337"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1339"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Both eigenvalues are negative =&gt; stable fixed point</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/all.html">all</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/complex.html">Re</a></span><span class="op">(</span><span class="va">eig_J</span><span class="op">$</span><span class="va">values</span><span class="op">)</span> <span class="op">&lt;</span> <span class="fl">0</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] TRUE</code></pre>
@@ -380,16 +380,16 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <span class="header-section-number">B.5</span> Positive definite matrices<a aria-label="anchor" class="anchor" href="#positive-definite-matrices"><i class="fas fa-link"></i></a>
 </h2>
 <p>A symmetric matrix <span class="math inline">\(A\)</span> is <strong>positive definite</strong> if <span class="math inline">\(\mathbf{x}^T A \mathbf{x} &gt; 0\)</span> for all nonzero <span class="math inline">\(\mathbf{x}\)</span>. Equivalently, all eigenvalues are positive. Positive definiteness arises in quadratic payoff functions and in verifying second-order conditions for optimisation problems.</p>
-<div class="sourceCode" id="cb1339"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1341"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">A</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">4</span>, <span class="fl">1</span>, <span class="fl">1</span>, <span class="fl">3</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
 <span><span class="co"># Check via eigenvalues</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/eigen.html">eigen</a></span><span class="op">(</span><span class="va">A</span><span class="op">)</span><span class="op">$</span><span class="va">values</span></span></code></pre></div>
 <pre><code>#&gt; [1] 4.62 2.38</code></pre>
-<div class="sourceCode" id="cb1341"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1343"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/all.html">all</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/eigen.html">eigen</a></span><span class="op">(</span><span class="va">A</span><span class="op">)</span><span class="op">$</span><span class="va">values</span> <span class="op">&gt;</span> <span class="fl">0</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] TRUE</code></pre>
-<div class="sourceCode" id="cb1343"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1345"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Check via Cholesky decomposition (succeeds only for positive definite matrices)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/chol.html">chol</a></span><span class="op">(</span><span class="va">A</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;      [,1] [,2]
@@ -409,7 +409,7 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 \Delta_n = \left\{ \mathbf{p} \in \mathbb{R}^n \;\middle|\; p_i \geq 0,\; \sum_{i=1}^{n} p_i = 1 \right\}
 \]</span></p>
 <p>For <span class="math inline">\(n = 2\)</span>, the simplex is a line segment; for <span class="math inline">\(n = 3\)</span>, it is a triangle.</p>
-<div class="sourceCode" id="cb1345"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1347"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Check whether a vector is a valid mixed strategy</span></span>
 <span><span class="va">is_mixed_strategy</span> <span class="op">&lt;-</span> <span class="kw">function</span><span class="op">(</span><span class="va">p</span>, <span class="va">tol</span> <span class="op">=</span> <span class="fl">1e-10</span><span class="op">)</span> <span class="op">{</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/r/base/all.html">all</a></span><span class="op">(</span><span class="va">p</span> <span class="op">&gt;=</span> <span class="op">-</span><span class="va">tol</span><span class="op">)</span> <span class="op">&amp;&amp;</span> <span class="fu"><a href="https://rdrr.io/r/base/MathFun.html">abs</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sum.html">sum</a></span><span class="op">(</span><span class="va">p</span><span class="op">)</span> <span class="op">-</span> <span class="fl">1</span><span class="op">)</span> <span class="op">&lt;</span> <span class="va">tol</span></span>
@@ -417,7 +417,7 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <span></span>
 <span><span class="fu">is_mixed_strategy</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">0.3</span>, <span class="fl">0.5</span>, <span class="fl">0.2</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] TRUE</code></pre>
-<div class="sourceCode" id="cb1347"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1349"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">is_mixed_strategy</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">0.5</span>, <span class="fl">0.6</span>, <span class="op">-</span><span class="fl">0.1</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] FALSE</code></pre>
 </div>
@@ -431,7 +431,7 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <li>The <strong>core</strong> of a cooperative game (see <a href="sec-cooperative-gt.html#sec-cooperative-gt">9</a>).</li>
 <li>The <strong>feasible payoff region</strong> of a repeated game (see <a href="sec-repeated-games.html#sec-repeated-games">8</a>).</li>
 </ul>
-<div class="sourceCode" id="cb1349"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1351"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Convex combination of two strategy vectors</span></span>
 <span><span class="va">p1</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">0.7</span>, <span class="fl">0.2</span>, <span class="fl">0.1</span><span class="op">)</span></span>
 <span><span class="va">p2</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">0.1</span>, <span class="fl">0.5</span>, <span class="fl">0.4</span><span class="op">)</span></span>
@@ -440,7 +440,7 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <span><span class="va">p_mix</span> <span class="op">&lt;-</span> <span class="va">lambda</span> <span class="op">*</span> <span class="va">p1</span> <span class="op">+</span> <span class="op">(</span><span class="fl">1</span> <span class="op">-</span> <span class="va">lambda</span><span class="op">)</span> <span class="op">*</span> <span class="va">p2</span></span>
 <span><span class="va">p_mix</span></span></code></pre></div>
 <pre><code>#&gt; [1] 0.46 0.32 0.22</code></pre>
-<div class="sourceCode" id="cb1351"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1353"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">is_mixed_strategy</span><span class="op">(</span><span class="va">p_mix</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] TRUE</code></pre>
 </div>
@@ -449,14 +449,14 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <span class="header-section-number">B.6.3</span> The support of a mixed strategy<a aria-label="anchor" class="anchor" href="#the-support-of-a-mixed-strategy"><i class="fas fa-link"></i></a>
 </h3>
 <p>The <strong>support</strong> of a mixed strategy <span class="math inline">\(\mathbf{p}\)</span> is the set of pure strategies that receive positive probability: <span class="math inline">\(\text{supp}(\mathbf{p}) = \{i : p_i &gt; 0\}\)</span>. In a Nash equilibrium, every pure strategy in the support must yield the same expected payoff (the indifference principle from <a href="sec-mixed-strategies.html#sec-mixed-strategies">5</a>).</p>
-<div class="sourceCode" id="cb1353"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1355"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">support</span> <span class="op">&lt;-</span> <span class="kw">function</span><span class="op">(</span><span class="va">p</span>, <span class="va">tol</span> <span class="op">=</span> <span class="fl">1e-10</span><span class="op">)</span> <span class="op">{</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/r/base/which.html">which</a></span><span class="op">(</span><span class="va">p</span> <span class="op">&gt;</span> <span class="va">tol</span><span class="op">)</span></span>
 <span><span class="op">}</span></span>
 <span></span>
 <span><span class="fu">support</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">0.5</span>, <span class="fl">0</span>, <span class="fl">0.5</span>, <span class="fl">0</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] 1 3</code></pre>
-<div class="sourceCode" id="cb1355"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1357"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">support</span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">0.25</span>, <span class="fl">0.25</span>, <span class="fl">0.25</span>, <span class="fl">0.25</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt; [1] 1 2 3 4</code></pre>
 </div>
@@ -476,13 +476,13 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <span class="header-section-number">B.7.2</span> Singular value decomposition (SVD)<a aria-label="anchor" class="anchor" href="#singular-value-decomposition-svd"><i class="fas fa-link"></i></a>
 </h3>
 <p>The SVD decomposes any <span class="math inline">\(m \times n\)</span> matrix as <span class="math inline">\(A = U \Sigma V^T\)</span>. It is useful for low-rank approximations and for diagnosing near-singular payoff matrices.</p>
-<div class="sourceCode" id="cb1357"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1359"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">A</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/matrix.html">matrix</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="fl">1</span>, <span class="fl">2</span>, <span class="fl">3</span>, <span class="fl">4</span>, <span class="fl">5</span>, <span class="fl">6</span><span class="op">)</span>, nrow <span class="op">=</span> <span class="fl">2</span>, byrow <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">s</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/svd.html">svd</a></span><span class="op">(</span><span class="va">A</span><span class="op">)</span></span>
 <span><span class="va">s</span><span class="op">$</span><span class="va">d</span>  <span class="co"># singular values</span></span></code></pre></div>
 <pre><code>#&gt; [1] 9.508 0.773</code></pre>
-<div class="sourceCode" id="cb1359"><pre class="downlit sourceCode r">
+<div class="sourceCode" id="cb1361"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co"># Reconstruct: U %*% diag(d) %*% t(V) = A</span></span>
 <span><span class="va">s</span><span class="op">$</span><span class="va">u</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="fu"><a href="https://rdrr.io/r/base/diag.html">diag</a></span><span class="op">(</span><span class="va">s</span><span class="op">$</span><span class="va">d</span><span class="op">)</span> <span class="op"><a href="https://rdrr.io/r/base/matmult.html">%*%</a></span> <span class="fu"><a href="https://rdrr.io/r/base/t.html">t</a></span><span class="op">(</span><span class="va">s</span><span class="op">$</span><span class="va">v</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;      [,1] [,2] [,3]
@@ -740,7 +740,7 @@ a_{11} q + a_{12}(1-q) = a_{21} q + a_{22}(1-q)
 <!-- verified-downloads:start -->
 
 <!-- verified-downloads:end -->
-</main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
+<nav aria-label="Publication information" class="publication-links"><p><a href="https://cttir.github.io/strategy-in-r/impressum.html">Book imprint</a> · <a href="https://cttir.github.io/website/impressum/">Legal notice (German)</a> · <a href="https://cttir.github.io/website/datenschutz/">Privacy policy (German)</a> · <a href="https://cttir.github.io/strategy-in-r/impressum.html#vg-wort">VG WORT and privacy</a></p></nav></main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
 <nav aria-label="On this page" data-toggle="toc" id="toc"><h2>On this page</h2>
 <ul class="nav navbar-nav">
 <li><a class="nav-link" href="#sec-linear-algebra"><span class="header-section-number">B</span> Linear Algebra Essentials</a></li>

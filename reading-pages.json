@@ -1,0 +1,57 @@
+[
+  {
+    "path": "read-sec-custom-solvers-learning-objectives-13.html",
+    "chapter": "sec-custom-solvers.html",
+    "title": "Building Custom Solvers in R — Learning objectives"
+  },
+  {
+    "path": "read-sec-custom-solvers-implementation-in-r-8.html",
+    "chapter": "sec-custom-solvers.html",
+    "title": "Building Custom Solvers in R — Implementation in R"
+  },
+  {
+    "path": "read-sec-extensive-form-learning-objectives-4.html",
+    "chapter": "sec-extensive-form.html",
+    "title": "Extensive-Form Games — Learning objectives"
+  },
+  {
+    "path": "read-sec-extensive-form-implementation-in-r-3.html",
+    "chapter": "sec-extensive-form.html",
+    "title": "Extensive-Form Games — Implementation in R"
+  },
+  {
+    "path": "read-sec-gtree-package-learning-objectives-11.html",
+    "chapter": "sec-gtree-package.html",
+    "title": "The gtree Package — Learning objectives"
+  },
+  {
+    "path": "read-sec-gtree-package-sec-gtree-implementation.html",
+    "chapter": "sec-gtree-package.html",
+    "title": "The gtree Package — Implementation in R"
+  },
+  {
+    "path": "read-sec-nashpy-reticulate-learning-objectives-12.html",
+    "chapter": "sec-nashpy-reticulate.html",
+    "title": "nashpy via reticulate — Learning objectives"
+  },
+  {
+    "path": "read-sec-nashpy-reticulate-sec-nashpy-implementation.html",
+    "chapter": "sec-nashpy-reticulate.html",
+    "title": "nashpy via reticulate — Implementation in R"
+  },
+  {
+    "path": "read-sec-solutions-chapter-1-what-is-a-game.html",
+    "chapter": "sec-solutions.html",
+    "title": "Exercise Solutions — Chapter 1: What is a Game?"
+  },
+  {
+    "path": "read-sec-solutions-chapter-5-extensive-form-games.html",
+    "chapter": "sec-solutions.html",
+    "title": "Exercise Solutions — Chapter 5: Extensive-Form Games"
+  },
+  {
+    "path": "read-sec-solutions-chapter-8-cooperative-game-theory.html",
+    "chapter": "sec-solutions.html",
+    "title": "Exercise Solutions — Chapter 8: Cooperative Game Theory"
+  }
+]
