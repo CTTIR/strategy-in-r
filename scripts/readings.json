@@ -1,0 +1,130 @@
+{
+  "sec-custom-solvers.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-sec-custom-solvers-learning-objectives-13.html",
+        "sections": [
+          "learning-objectives-13",
+          "motivation-13",
+          "theory-13"
+        ],
+        "title": "Building Custom Solvers in R — Learning objectives"
+      },
+      {
+        "file": "read-sec-custom-solvers-implementation-in-r-8.html",
+        "sections": [
+          "implementation-in-r-8",
+          "worked-example-11",
+          "extensions-13",
+          "exercises-13"
+        ],
+        "title": "Building Custom Solvers in R — Implementation in R"
+      }
+    ]
+  },
+  "sec-extensive-form.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-sec-extensive-form-learning-objectives-4.html",
+        "sections": [
+          "learning-objectives-4",
+          "motivation-4",
+          "theory-4"
+        ],
+        "title": "Extensive-Form Games — Learning objectives"
+      },
+      {
+        "file": "read-sec-extensive-form-implementation-in-r-3.html",
+        "sections": [
+          "implementation-in-r-3",
+          "worked-example-4",
+          "extensions-4",
+          "exercises-4"
+        ],
+        "title": "Extensive-Form Games — Implementation in R"
+      }
+    ]
+  },
+  "sec-gtree-package.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-sec-gtree-package-learning-objectives-11.html",
+        "sections": [
+          "learning-objectives-11",
+          "motivation-11",
+          "theory-11"
+        ],
+        "title": "The gtree Package — Learning objectives"
+      },
+      {
+        "file": "read-sec-gtree-package-sec-gtree-implementation.html",
+        "sections": [
+          "sec-gtree-implementation",
+          "sec-ultimatum-worked-example",
+          "extensions-11",
+          "exercises-11"
+        ],
+        "title": "The gtree Package — Implementation in R"
+      }
+    ]
+  },
+  "sec-nashpy-reticulate.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-sec-nashpy-reticulate-learning-objectives-12.html",
+        "sections": [
+          "learning-objectives-12",
+          "motivation-12",
+          "theory-12"
+        ],
+        "title": "nashpy via reticulate — Learning objectives"
+      },
+      {
+        "file": "read-sec-nashpy-reticulate-sec-nashpy-implementation.html",
+        "sections": [
+          "sec-nashpy-implementation",
+          "sec-nashpy-worked-example",
+          "extensions-12",
+          "exercises-12"
+        ],
+        "title": "nashpy via reticulate — Implementation in R"
+      }
+    ]
+  },
+  "sec-solutions.html": {
+    "subdivide": [],
+    "readings": [
+      {
+        "file": "read-sec-solutions-chapter-1-what-is-a-game.html",
+        "sections": [
+          "chapter-1-what-is-a-game",
+          "chapter-2-normal-form-games",
+          "chapter-3-nash-equilibrium",
+          "chapter-4-mixed-strategies"
+        ],
+        "title": "Exercise Solutions — Chapter 1: What is a Game?"
+      },
+      {
+        "file": "read-sec-solutions-chapter-5-extensive-form-games.html",
+        "sections": [
+          "chapter-5-extensive-form-games",
+          "chapter-6-bayesian-games",
+          "chapter-7-repeated-games"
+        ],
+        "title": "Exercise Solutions — Chapter 5: Extensive-Form Games"
+      },
+      {
+        "file": "read-sec-solutions-chapter-8-cooperative-game-theory.html",
+        "sections": [
+          "chapter-8-cooperative-game-theory",
+          "additional-selected-solutions"
+        ],
+        "title": "Exercise Solutions — Chapter 8: Cooperative Game Theory"
+      }
+    ]
+  }
+}
