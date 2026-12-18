@@ -190,7 +190,7 @@ cat(sprintf("  Loop-based:  %.3f s (sd: %.3f)\n", time_loop$mean, time_loop$sd))
 ```
 
 ```
-#>   Loop-based:  0.206 s (sd: 0.018)
+#>   Loop-based:  0.203 s (sd: 0.020)
 ```
 
 ``` r
@@ -198,7 +198,7 @@ cat(sprintf("  Vectorized:  %.3f s (sd: %.3f)\n", time_vec$mean, time_vec$sd))
 ```
 
 ```
-#>   Vectorized:  0.013 s (sd: 0.008)
+#>   Vectorized:  0.012 s (sd: 0.008)
 ```
 
 ``` r
@@ -206,7 +206,7 @@ cat(sprintf("  Speedup:     %.1fx\n", time_loop$mean / time_vec$mean))
 ```
 
 ```
-#>   Speedup:     16.4x
+#>   Speedup:     16.7x
 ```
 
 ### Verifying correctness
@@ -475,9 +475,9 @@ for (i in seq_len(nrow(prealloc_df))) {
 
 ```
 #>   1,000     0.0030    0.0020      1x
-#>   5,000     0.0170    0.0010      17x
+#>   5,000     0.0160    0.0000      Infx
 #>   10,000    0.0640    0.0000      Infx
-#>   20,000    0.2490    0.0010      249x
+#>   20,000    0.2440    0.0010      244x
 ```
 
 The growing vector copies the entire vector on each append, producing $O(n^2)$ total work. Pre-allocation is $O(n)$.
