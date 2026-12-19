@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Monte Carlo tree search in base R, the self-play training paradigm, and how AlphaZero combines MCTS with deep learning to master board games from scratch.
+> Monte Carlo tree search is implemented in base R. The self-play training paradigm is illustrated by the way AlphaZero combines MCTS with deep learning to master board games from scratch.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -385,7 +385,7 @@ The visit count distribution reveals MCTS's reasoning: the distribution records 
 
 - **AlphaZero's neural MCTS**: Replace random rollouts with a neural network evaluation trained on self-play data, creating a virtuous cycle of improving evaluation, search, and training data [@silver2017alphazero].
 - **Progressive widening**: In games with large branching factors, expand moves proportional to visit count, focusing computation on promising subtrees.
-- **RAVE (Rapid Action Value Estimation)**: Share value estimates across sibling nodes to accelerate convergence in early search.
+- **RAVE (Rapid Action Value Estimation)**: Share value estimates across sibling nodes to accelerate convergence in the early stages of the search.
 - **Temperature-based move selection**: Sample moves proportional to $N(s,a)^{1/\tau}$ during training to maintain exploration diversity.
 - **Counterfactual regret minimization** (\@ref(sec-cfr)) provides an alternative tree-search framework for imperfect-information games where MCTS struggles.
 - **Multi-agent RL** (\@ref(sec-multi-agent-rl)) covers how to train agents in games with more than two players.
@@ -398,4 +398,4 @@ The visit count distribution reveals MCTS's reasoning: the distribution records 
 
 3. **Game tree size.** Tic-Tac-Toe has at most $9! = 362{,}880$ possible game sequences (fewer accounting for terminal states). Write a function that exactly counts the number of distinct game sequences that end in X winning, O winning, and a draw using exhaustive enumeration (recursion). Compare the exact win probabilities under random play with the MCTS estimates from the worked example.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

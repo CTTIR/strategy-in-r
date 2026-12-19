@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Real-world applications of game theory analyzed with R — spectrum auctions, kidney exchange, and Braess's paradox in traffic routing.
+> Spectrum auctions, kidney exchange, and Braess's paradox in traffic routing illustrate practical applications of game theory analyzed in R.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -359,7 +359,7 @@ The gap between the Wardrop equilibrium and the social optimum is the **price of
 
 ## Extensions
 
-- **Combinatorial auctions** extend spectrum auctions to bundled items, requiring more sophisticated bidding languages and winner-determination algorithms.
+- **Combinatorial auctions** extend spectrum auctions to bundles of items and require more sophisticated bidding languages and algorithms for determining the winner.
 - **Kidney exchange chains** initiated by altruistic donors allow longer exchange cycles, dramatically increasing the number of feasible transplants. See @roth2004 for the foundational design.
 - **Algorithmic game theory** provides bounds on the price of anarchy for general network routing games — see @roughgarden2005 for the definitive treatment.
 - **Mechanism design** (\@ref(sec-mechanism-design)) provides the theoretical foundation for designing auctions and matching markets that achieve desired social outcomes.
@@ -372,4 +372,4 @@ The gap between the Wardrop equilibrium and the social optimum is the **price of
 
 3. **Braess with tolls.** Suppose a social planner can impose a toll $\tau$ on the shortcut road $A \to B$. Find the value of $\tau$ that makes the Wardrop equilibrium coincide with the social optimum (i.e., the Pigouvian toll). Implement the computation in R and verify that the resulting travel times equal the social optimum from the worked example.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

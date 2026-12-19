@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Solutions to end-of-chapter exercises.
+> Solutions are provided for the exercises at the end of each chapter.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```

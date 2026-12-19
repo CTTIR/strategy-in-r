@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Game trees, backward induction, and subgame perfect equilibrium --- the tools for analyzing sequential strategic interaction where timing and information matter.
+> Where timing and information matter, sequential strategic interaction is analyzed using game trees, backward induction, and subgame perfect equilibrium.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -84,7 +84,7 @@ We implement the entry deterrence game --- a classic example from industrial org
 Consider an **entry deterrence game** with two players:
 
 - **Entrant** (Player 1) chooses to **Enter** or **Stay Out**.
-- **Incumbent** (Player 2), if entry occurs, chooses to **Accommodate** or **Fight**.
+- If entry occurs, the **Incumbent** (Player 2) chooses whether to **Accommodate** or **Fight**.
 
 The payoffs are: if the entrant stays out, the incumbent keeps the monopoly (Entrant: 0, Incumbent: 3). If the entrant enters and the incumbent accommodates, both share the market (Entrant: 2, Incumbent: 1). If the entrant enters and the incumbent fights, both suffer losses (Entrant: -1, Incumbent: -1).
 
@@ -315,4 +315,4 @@ For the foundational treatment of extensive-form games and backward induction, s
 
 5. **Centipede game.** Two players alternate for 4 rounds, each choosing to **Stop** (ending the game) or **Continue** (passing to the other player). At round $k$, stopping gives the stopper $k$ and the other player $0$. If both continue for all 4 rounds, each receives 3. What does backward induction predict? Implement this in R by extending `backward_induction()` to handle a 4-node sequential game. Discuss why human behaviour in laboratory experiments typically departs from the backward-induction prediction.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

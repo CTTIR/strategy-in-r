@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> A computational exploration of Nowak and May's spatial Prisoner's Dilemma, showing how local interaction on a lattice allows cooperation to survive through cluster formation — even without memory, reciprocity, or reputation.
+> A computational analysis of Nowak and May's spatial Prisoner's Dilemma illustrates how local interaction on a lattice allows cooperation to persist through cluster formation, even in the absence of memory, reciprocity, or reputation.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 source(here::here("R", "axelrod.R"))
@@ -40,7 +40,7 @@ Spatial structure breaks this assumption. When interaction is **local** — each
 The model works as follows:
 
 1. **Grid**: An $N \times N$ lattice with periodic boundary conditions (a torus, so edges wrap around).
-2. **Strategies**: Each cell is either a cooperator (C) or a defector (D).
+2. **Strategies**: Each cell represents either a cooperator (C) or a defector (D).
 3. **Interaction**: Each cell plays a one-shot PD with each of its eight Moore neighbors and itself (nine games total). The cell's score is the sum of payoffs from all nine games.
 4. **Update**: Synchronously, every cell adopts the strategy of the highest-scoring cell in its Moore neighborhood (including itself). Ties are broken in favor of the current occupant.
 
@@ -237,4 +237,4 @@ The cooperation rate drops sharply in the first few generations as isolated coop
 
 3. **Initial cluster.** Instead of random initial placement, start with a single $5 \times 5$ block of cooperators in the center of a $30 \times 30$ grid of defectors. Does the cooperator block survive? Grow? How does the outcome depend on $T$?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

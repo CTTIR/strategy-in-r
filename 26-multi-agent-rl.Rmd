@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.
+> The analysis covers independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -82,7 +82,7 @@ This paradigm elegantly sidesteps the non-stationarity problem during learning w
 1. Start with an initial policy for each agent.
 2. Compute a **meta-game** payoff matrix: the expected payoff when each agent plays each policy in its population.
 3. Solve the meta-game for a **meta-strategy** (e.g., a Nash equilibrium over the policy populations).
-4. Train a new **best response** policy for each agent against the opponent's current meta-strategy.
+4. For each agent, train a new **best response** policy against the opponent's current meta-strategy.
 5. Add the new policies to the populations and repeat.
 
 PSRO unifies several earlier approaches. When the meta-strategy solver is a Nash equilibrium computation and the best-response oracle is an RL algorithm, PSRO recovers the **double oracle** method from classical game theory. The framework has been applied to large-scale games including StarCraft [@vinyals2019].
@@ -379,4 +379,4 @@ For a comprehensive survey of MARL, see @shoham2009. The PSRO framework is detai
 
 3. **PSRO by hand.** Consider Rock-Paper-Scissors. Start with a population of two policies for each player: "always Rock" and "always Paper." Compute the $2 \times 2$ meta-game payoff matrix. Find the Nash equilibrium of this meta-game. What best-response policy should be added next? Repeat for one more iteration and discuss whether the meta-strategy converges toward the full-game Nash equilibrium of $(1/3, 1/3, 1/3)$.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

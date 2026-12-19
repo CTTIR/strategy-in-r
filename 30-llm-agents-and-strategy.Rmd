@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Large language models as game-playing agents: level-k reasoning, cognitive hierarchy theory, bounded rationality, and simulated beauty contest experiments in R.
+> Large language models are considered as game-playing agents in relation to level-k reasoning, cognitive hierarchy theory, and bounded rationality. Beauty contest experiments are simulated in R.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -300,7 +300,7 @@ cat(sprintf("Winner: Player %d (Level-%d, chose %.1f)\n",
 
 - **Experimental design for LLM evaluation**: To test an LLM's strategic level, present it with multiple beauty contest games using different $p$ values and population descriptions. A consistent level-k response pattern reveals the model's reasoning depth.
 - **Prompt sensitivity**: Rephrasing the same game (e.g., "competitive" vs. "cooperative" framing) can shift LLM behavior by 1--2 levels, paralleling human framing effects.
-- **Multi-game batteries**: Testing across Prisoner's Dilemma, public goods games, and ultimatum games builds a richer profile of strategic sophistication.
+- **Multi-game batteries**: Testing across the Prisoner's Dilemma, public goods games, and ultimatum games provides a more detailed profile of strategic sophistication.
 - **Q-learning** (\@ref(sec-q-learning)) and **multi-agent RL** (\@ref(sec-multi-agent-rl)) offer alternative approaches to AI game-playing that learn through experience rather than language understanding.
 
 For the foundational level-k theory, see @stahl1995; for cognitive hierarchy theory, see @camerer2004; and for the original beauty contest experiment, see @nagel1995.
@@ -313,4 +313,4 @@ For the foundational level-k theory, see @stahl1995; for cognitive hierarchy the
 
 3. **Iterated beauty contest.** Simulate 20 rounds of the beauty contest where players update their level each round: after each round, a player whose choice was far from the target increases their level by 1 (up to level 5). Does the population converge to Nash equilibrium over time? Plot the average choice per round.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).
