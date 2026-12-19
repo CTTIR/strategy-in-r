@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Emerging frontiers in strategic AI: computational complexity, multi-agent foundation models, and responsible deployment.
+> Emerging areas of research in strategic AI include computational complexity, multi-agent foundation models, and responsible deployment.
 
 
 ## Learning objectives {-}
@@ -64,7 +64,7 @@ Deploying strategic AI systems requires attention to:
 - **Transparency:** Can stakeholders understand the system's strategy?
 - **Fairness:** Does the system treat all participants equitably (\@ref(sec-fairness-ml))?
 - **Accountability:** Who is responsible when a strategic AI causes harm?
-- **Robustness:** Does the system behave well under adversarial or out-of-distribution conditions?
+- **Robustness:** How well does the system perform under adversarial or out-of-distribution conditions?
 
 ## Implementation in R {#sec-future-implementation}
 
@@ -938,4 +938,4 @@ This complexity gap explains why heuristic methods (MARL, evolutionary dynamics,
 
 3. **Book reflection.** Pick any two chapters from different parts of this book. Describe a real-world scenario where both solution concepts would apply simultaneously (e.g., a repeated Bayesian game on a network). What additional challenges arise from combining the two frameworks?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Extensive-form games and backward induction with the gtree package's domain-specific language --- plus a from-scratch pure-R implementation for solving game trees when external solvers are unavailable.
+> Extensive-form games and backward induction are illustrated using the domain-specific language of the gtree package. A pure-R implementation developed from first principles allows game trees to be solved when external solvers are unavailable.
 
 
 ## Learning objectives {-}
@@ -33,7 +33,7 @@ The gtree package models an extensive-form game as a sequence of **stages**. Eac
 
 - **Who moves**: a named player or "nature" (for chance nodes).
 - **What actions are available**: possibly conditional on variables set in earlier stages.
-- **What payoffs result**: formulas that reference earlier actions.
+- **What payoffs result**: formulas referring to previous actions.
 
 A typical gtree specification looks like this (pseudocode, since gtree is not installed):
 
@@ -935,7 +935,7 @@ configs |>
     <tr><td headers="depth" class="gt_row gt_right">5</td>
 <td headers="branching" class="gt_row gt_center">2</td>
 <td headers="n_terminals" class="gt_row gt_right">32</td>
-<td headers="time_ms" class="gt_row gt_right">1.00</td></tr>
+<td headers="time_ms" class="gt_row gt_right">0.00</td></tr>
     <tr><td headers="depth" class="gt_row gt_right">6</td>
 <td headers="branching" class="gt_row gt_center">2</td>
 <td headers="n_terminals" class="gt_row gt_right">64</td>
@@ -959,23 +959,23 @@ configs |>
     <tr><td headers="depth" class="gt_row gt_right">4</td>
 <td headers="branching" class="gt_row gt_center">3</td>
 <td headers="n_terminals" class="gt_row gt_right">81</td>
-<td headers="time_ms" class="gt_row gt_right">1.00</td></tr>
+<td headers="time_ms" class="gt_row gt_right">0.00</td></tr>
     <tr><td headers="depth" class="gt_row gt_right">5</td>
 <td headers="branching" class="gt_row gt_center">3</td>
 <td headers="n_terminals" class="gt_row gt_right">243</td>
-<td headers="time_ms" class="gt_row gt_right">2.00</td></tr>
+<td headers="time_ms" class="gt_row gt_right">1.00</td></tr>
     <tr><td headers="depth" class="gt_row gt_right">6</td>
 <td headers="branching" class="gt_row gt_center">3</td>
 <td headers="n_terminals" class="gt_row gt_right">729</td>
-<td headers="time_ms" class="gt_row gt_right">5.00</td></tr>
+<td headers="time_ms" class="gt_row gt_right">4.00</td></tr>
     <tr><td headers="depth" class="gt_row gt_right">7</td>
 <td headers="branching" class="gt_row gt_center">3</td>
 <td headers="n_terminals" class="gt_row gt_right">2,187</td>
-<td headers="time_ms" class="gt_row gt_right">18.00</td></tr>
+<td headers="time_ms" class="gt_row gt_right">13.00</td></tr>
     <tr><td headers="depth" class="gt_row gt_right">8</td>
 <td headers="branching" class="gt_row gt_center">3</td>
 <td headers="n_terminals" class="gt_row gt_right">6,561</td>
-<td headers="time_ms" class="gt_row gt_right">55.00</td></tr>
+<td headers="time_ms" class="gt_row gt_right">41.00</td></tr>
   </tbody>
   
 </table>
@@ -1035,4 +1035,4 @@ For the foundational theory of extensive-form games and backward induction, see 
 
 3. **Visualizing larger trees.** Extend the `flatten_tree()` function to handle a three-round bargaining game (alternating Proposers, two actions per round, acceptance or rejection at each stage). Generate the game tree visualization with the equilibrium path highlighted. What modifications to the layout algorithm are needed to prevent node overlap at deeper levels?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

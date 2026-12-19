@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Generative adversarial networks through the lens of game theory: the minimax formulation, Nash equilibrium, mode collapse, and a 1D distribution-matching implementation in base R.
+> The game-theoretic analysis of generative adversarial networks covers the minimax formulation, Nash equilibrium, and mode collapse. Matching of 1D distributions is implemented in base R.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - Formulate GAN training as a two-player zero-sum minimax game.
 - Explain how the Nash equilibrium of the GAN game corresponds to perfect generation.
 - Implement a simplified 1D GAN analogue in base R with gradient-based updates.
-- Diagnose mode collapse as a game-theoretic failure mode.
+- Identify mode collapse as a failure mode in game-theoretic terms.
 
 ## Motivation
 
@@ -448,4 +448,4 @@ For the foundational GAN paper, see @goodfellow2014.
 
 3. **Non-saturating loss.** The original GAN objective can saturate when the generator is poor ($D(G(z)) \approx 0$). Implement the non-saturating alternative where the generator maximizes $\mathbb{E}[\log D(G(z))]$ instead of minimizing $\mathbb{E}[\log(1 - D(G(z)))]$. Compare training curves.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

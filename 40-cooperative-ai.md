@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Commitment devices, program equilibrium, and welfare gains from AI-to-AI cooperation mechanisms.
+> The analysis addresses commitment devices, program equilibrium, and welfare gains associated with AI-to-AI cooperation mechanisms.
 
 
 ## Learning objectives {-}
@@ -57,7 +57,7 @@ For AI systems, the key requirements for effective commitment are:
 
 1. **Transparency** — the code can be inspected.
 2. **Verifiability** — the inspecting agent can confirm that the code will be executed as written.
-3. **Immutability** — the committed agent cannot modify its code after inspection.
+3. **Immutability** — once the code has been inspected, the committed agent cannot modify it.
 
 ## Implementation in R {#sec-cooperative-implementation}
 
@@ -496,4 +496,4 @@ cat("\nequilibrium of (1, 1) from Always Defect.\n")
 
 3. **Noisy code inspection.** Modify the commitment framework so that each player reads the opponent's code correctly with probability 0.9 and misreads it with probability 0.1. Simulate 1,000 rounds of PD under conditional cooperation with noisy inspection. What cooperation rate emerges, and how does it compare to the perfect-inspection case?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

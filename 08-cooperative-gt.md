@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> An introduction to cooperative game theory with transferable utility. Covers the characteristic function, the core, and the Shapley value with computational examples in R, including a worked cost-sharing problem for three municipalities.
+> The analysis introduces cooperative game theory for games with transferable utility. The characteristic function, the core, and the Shapley value are illustrated by computations in R, including a worked example of cost sharing among three municipalities.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - Define a transferable-utility (TU) game using its characteristic function and explain how it differs from non-cooperative models.
 - Compute the core of a cooperative game and determine whether a given allocation lies in the core.
 - Calculate the Shapley value for small games by hand and in R, and interpret its fairness properties.
-- Apply cooperative game theory to practical cost-sharing and voting-power problems.
+- Apply cooperative game theory to practical questions of cost sharing and voting power.
 
 ## Motivation
 
@@ -1446,4 +1446,4 @@ For the mathematical foundations of cooperative game theory, see @von-neumann194
 
 5. **Scaling to larger games.** Implement a Monte Carlo approximation of the Shapley value that samples $K$ random permutations instead of enumerating all $n!$. Test it on a 10-player game where $v(S) = |S|^2$ and compare the approximation error for $K = 100$, $K = 1000$, and $K = 10000$.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

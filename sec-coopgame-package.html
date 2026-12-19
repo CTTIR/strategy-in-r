@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 12 The CoopGame Package | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  A conceptual survey of the CoopGame R package for transferable utility games, followed by from-scratch implementations of the..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The CoopGame R package is introduced in the context of transferable utility games. The characteristic function, computation of the core by..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 12 The CoopGame Package | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-coopgame-package.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  A conceptual survey of the CoopGame R package for transferable utility games, followed by from-scratch implementations of the..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The CoopGame R package is introduced in the context of transferable utility games. The characteristic function, computation of the core by..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 12 The CoopGame Package | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  A conceptual survey of the CoopGame R package for transferable utility games, followed by from-scratch implementations of the..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The CoopGame R package is introduced in the context of transferable utility games. The characteristic function, computation of the core by..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-coopgame-package.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-coopgame-package.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>A conceptual survey of the CoopGame R package for transferable utility games, followed by from-scratch implementations of the characteristic function, core computation via linear constraints, and the nucleolus, with a three-player production game worked example and simplex visualization.</p>
+<p>The CoopGame R package is introduced in the context of transferable utility games. The characteristic function, computation of the core by linear constraints, and the nucleolus are implemented from first principles and illustrated using a three-player production game and a simplex visualization.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-10">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-10"><i class="fas fa-link"></i></a>
@@ -194,7 +194,7 @@
 <li>Represent cooperative games via a characteristic function vector using binary coalition encoding.</li>
 <li>Compute the core of a three-player game by setting up linear inequality constraints in base R.</li>
 <li>Understand the nucleolus as the allocation minimizing maximum coalition dissatisfaction.</li>
-<li>Visualize the core as a feasible region on a simplex plot using ggplot2.</li>
+<li>Use ggplot2 to represent the core as a feasible region on a simplex plot.</li>
 </ul>
 </div>
 <div class="section level2" id="motivation-10" number="12.1">
@@ -1577,7 +1577,7 @@ Figure 12.1: The core of the three-player production game (shaded polygon) withi
 <li><p><strong>Convexity check.</strong> Write a function that checks whether a game is convex (marginal contributions are non-decreasing). Test it on the production game. Is it convex? If not, find a player and pair of coalitions that violate the condition.</p></li>
 <li><p><strong>Shrinking the pie.</strong> Change the grand coalition value from 80 to 60, keeping all pair values the same. Recompute the core vertices. Does the core shrink, or does it become empty? If it becomes empty, explain which constraint(s) are violated and why the game becomes unbalanced.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -1800,7 +1800,7 @@ Figure 12.1: The core of the three-player production game (shaded polygon) withi
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

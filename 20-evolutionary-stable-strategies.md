@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Formalizing evolutionary stability: ESS conditions, computational verification for symmetric games, invasion dynamics, and the Hawk-Dove-Retaliator game.
+> Evolutionary stability is formalized in terms of ESS conditions. The analysis covers computational verification for symmetric games, invasion dynamics, and the Hawk-Dove-Retaliator game.
 
 
 ## Learning objectives {-}
@@ -574,7 +574,7 @@ cat("  Hawk is driven out — Retaliator resists Hawk invasion.\n")
 
 - **Mixed ESS**: When no pure strategy is ESS, the stable outcome may be a mixed strategy. For 2-strategy games, the ESS mixture can be found analytically; for larger games, the Bishop-Cannings theorem provides necessary conditions [@maynardsmith1982].
 - **Finite populations**: In finite populations, stochastic effects mean that even ESS populations can be invaded by neutral drift. Nowak et al. [-@nowak2004] introduced stochastic stability concepts for evolutionary dynamics.
-- **Multi-population ESS**: When different roles exist (e.g., buyer and seller), the relevant concept is the **asymmetric ESS** analyzed in bimatrix games.
+- **Multi-population ESS**: For distinct roles (e.g., buyer and seller), the relevant concept is the **asymmetric ESS** analyzed in bimatrix games.
 - **Connection to replicator dynamics**: The replicator equation (\@ref(sec-replicator-dynamics)) provides the dynamic justification for ESS — every ESS is an asymptotically stable rest point of the replicator dynamics, though the converse is not always true.
 
 ## Exercises {-}
@@ -585,4 +585,4 @@ cat("  Hawk is driven out — Retaliator resists Hawk invasion.\n")
 
 3. **Invasion barrier.** For the Hawk-Dove game with $V = 6$ and $C = 10$, compute the mixed ESS analytically ($p^* = V/C$). Then write code to find the maximum mutant fraction $\bar{\epsilon}$ at which the incumbent still has a payoff advantage over a pure-Hawk mutant. Plot the advantage curve and mark $\bar{\epsilon}$ on the graph.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

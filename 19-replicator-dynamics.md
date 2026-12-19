@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> An introduction to the replicator equation — the central dynamical system of evolutionary game theory — with ODE solutions in R for Rock-Paper-Scissors and Hawk-Dove games, including simplex visualization.
+> The replicator equation, the central dynamical system of evolutionary game theory, is introduced using Rock-Paper-Scissors and Hawk-Dove games. The ODEs are solved in R and the results visualized on the simplex.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - State the replicator equation and explain the biological and game-theoretic intuition behind each term.
 - Use `deSolve` to numerically integrate the replicator equation for arbitrary payoff matrices.
 - Visualize replicator dynamics on the two-dimensional simplex for three-strategy games.
-- Analyze convergence to equilibrium in Hawk-Dove and cycling behavior in Rock-Paper-Scissors.
+- Analyze convergence to equilibrium in Hawk-Dove and the cyclic behavior observed in Rock-Paper-Scissors.
 
 ## Motivation
 
@@ -321,4 +321,4 @@ This shows that the replicator equation's behavior depends qualitatively on the 
 
 3. **Payoff perturbation.** Modify the RPS payoff matrix to be slightly asymmetric: change the (1,2) entry from $-1$ to $-1.1$. Run the dynamics and plot the trajectory. Does the system still cycle, or does it now converge to a vertex? Explain why breaking the skew-symmetry changes the qualitative dynamics.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 27 Multi-Agent Reinforcement Learning | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.  Learning..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The analysis covers independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 27 Multi-Agent Reinforcement Learning | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-multi-agent-rl.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.  Learning..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The analysis covers independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 27 Multi-Agent Reinforcement Learning | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.  Learning..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The analysis covers independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-multi-agent-rl.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-multi-agent-rl.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>Independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.</p>
+<p>The analysis covers independent learners, joint-action learners, minimax-Q for zero-sum games, and the conceptual foundations of MADDPG and PSRO.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-25">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-25"><i class="fas fa-link"></i></a>
@@ -263,7 +263,7 @@ Q_i(a_i, a_{-i}) \leftarrow Q_i(a_i, a_{-i}) + \alpha \left[ r_i - Q_i(a_i, a_{-
 <li>Start with an initial policy for each agent.</li>
 <li>Compute a <strong>meta-game</strong> payoff matrix: the expected payoff when each agent plays each policy in its population.</li>
 <li>Solve the meta-game for a <strong>meta-strategy</strong> (e.g., a Nash equilibrium over the policy populations).</li>
-<li>Train a new <strong>best response</strong> policy for each agent against the opponent’s current meta-strategy.</li>
+<li>For each agent, train a new <strong>best response</strong> policy against the opponent’s current meta-strategy.</li>
 <li>Add the new policies to the populations and repeat.</li>
 </ol>
 <p>PSRO unifies several earlier approaches. When the meta-strategy solver is a Nash equilibrium computation and the best-response oracle is an RL algorithm, PSRO recovers the <strong>double oracle</strong> method from classical game theory. The framework has been applied to large-scale games including StarCraft <span class="citation">(<a href="references.html#ref-vinyals2019">Vinyals et al., 2019</a>)</span>.</p>
@@ -598,7 +598,7 @@ Figure 27.2: Win-rate matrix in Matching Pennies (row player’s win rate). Mini
 <li><p><strong>Minimax-Q with decaying learning rate.</strong> Modify the minimax-Q agent to use a decaying learning rate <span class="math inline">\(\alpha_t = 1 / (1 + 0.001 \cdot t)\)</span>. Run the Matching Pennies experiment again. Does the decaying rate improve convergence stability? Plot the strategy trajectory <span class="math inline">\(P(\text{Heads})\)</span> over episodes for both constant and decaying rates.</p></li>
 <li><p><strong>PSRO by hand.</strong> Consider Rock-Paper-Scissors. Start with a population of two policies for each player: “always Rock” and “always Paper.” Compute the <span class="math inline">\(2 \times 2\)</span> meta-game payoff matrix. Find the Nash equilibrium of this meta-game. What best-response policy should be added next? Repeat for one more iteration and discuss whether the meta-strategy converges toward the full-game Nash equilibrium of <span class="math inline">\((1/3, 1/3, 1/3)\)</span>.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -819,7 +819,7 @@ Figure 27.2: Win-rate matrix in Matching Pennies (row player’s win rate). Mini
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

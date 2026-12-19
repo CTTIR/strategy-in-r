@@ -177,7 +177,7 @@
 <h1>Building Custom Solvers in R — Implementation in R</h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-custom-solvers.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-custom-solvers.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <nav aria-label="Article navigation"><a href="sec-custom-solvers.html">15 Building Custom Solvers in R</a> · <a href="read-sec-custom-solvers-learning-objectives-13.html">Previous article</a></nav><!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <div data-editorial-body="" class="article-reading"><div class="section level2" id="implementation-in-r-8" number="15.3">
@@ -614,7 +614,7 @@ Figure 15.1: Fictitious play convergence in the Battle of the Sexes. The traject
 <li><p><strong>Lemke–Howson by hand.</strong> For the game with <span class="math inline">\(A = \begin{pmatrix} 4 &amp; 1 \\ 2 &amp; 3 \end{pmatrix}\)</span> and <span class="math inline">\(B = \begin{pmatrix} 3 &amp; 2 \\ 1 &amp; 4 \end{pmatrix}\)</span> (after shifting to ensure positivity), write out the best-response polytopes <span class="math inline">\(P\)</span> and <span class="math inline">\(Q\)</span>, enumerate all vertices with their labels, and trace the Lemke–Howson path starting from label <span class="math inline">\(k = 1\)</span>. Verify that the path arrives at a Nash equilibrium. You may present this as a table rather than code.</p></li>
 <li><p><strong>Hybrid solver.</strong> Write a function <code>hybrid_solver(A, B, exact_threshold = 5)</code> that uses support enumeration (via the <code>support_enumeration_general()</code> function from <a href="sec-nashpy-reticulate.html#sec-nashpy-reticulate">14</a>) when both <span class="math inline">\(m \leq\)</span> <code>exact_threshold</code> and <span class="math inline">\(n \leq\)</span> <code>exact_threshold</code>, and falls back to fictitious play with 10,000 iterations otherwise. Test your function on random games of sizes 3x3, 5x5, and 10x10. Report timing results and comment on the quality of the fictitious play approximation relative to the exact solution.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div></div>
 <div class="chapter-nav">
@@ -813,7 +813,7 @@ Figure 15.1: Fictitious play convergence in the Battle of the Sexes. The traject
 <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

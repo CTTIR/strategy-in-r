@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Supervised learning as a game against nature, regret minimization and regret matching, feature engineering for game-theoretic data, and cross-validation for strategic predictions.
+> Supervised learning is considered as a game against nature. The methods examined include regret minimization and regret matching, feature engineering for game-theoretic data, and cross-validation of strategic predictions.
 
 
 ## Learning objectives {-}
@@ -66,7 +66,7 @@ When applying ML to strategic settings, feature engineering matters. Common feat
 
 - **History features**: opponent's action frequencies over a sliding window.
 - **Payoff features**: expected payoff under each action given an opponent model.
-- **State features**: round number, cumulative scores, cooperation rate.
+- **State features**: the round number, cumulative scores, and the rate of cooperation.
 
 ## Implementation in R {#sec-ml-foundations-impl}
 
@@ -404,4 +404,4 @@ The opponent's recent cooperation rate is the strongest predictor — consistent
 
 3. **Window size sensitivity.** In the worked example, features use a 3-round sliding window. Repeat the analysis with window sizes of 1, 5, 10, and 20. Plot cross-validation accuracy versus window size and explain the trade-off between responsiveness and stability.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

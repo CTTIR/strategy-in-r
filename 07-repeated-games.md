@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> How repetition transforms strategic interaction. Covers finite and infinite horizon repeated games, discount factors, the folk theorem, and trigger strategies including Grim Trigger and Tit-for-Tat, with a worked example showing how cooperation can be sustained in the infinitely repeated Prisoner's Dilemma.
+> The analysis examines how repetition alters strategic interaction. The topics include repeated games with finite and infinite horizons, discount factors, the folk theorem, and trigger strategies including Grim Trigger and Tit-for-Tat. A worked example illustrates how cooperation can be sustained in the infinitely repeated Prisoner's Dilemma.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - Distinguish between finitely and infinitely repeated games and explain the role of the discount factor.
 - State the folk theorem and characterize the set of feasible and individually rational payoffs.
 - Describe Grim Trigger and Tit-for-Tat strategies and derive the conditions under which they sustain cooperation.
-- Plot the folk-theorem payoff region for a given stage game in R and verify trigger-strategy equilibria computationally.
+- For a given stage game, plot the folk-theorem payoff region in R and verify the trigger-strategy equilibria computationally.
 
 ## Motivation
 
@@ -890,4 +890,4 @@ For the formal treatment of the folk theorem and its variants, see @osborne2004 
 
 5. **Simulation.** Simulate 1000 rounds of the infinitely repeated PD (with a continuation probability of $\delta = 0.95$ each round) for two Grim Trigger players and two TFT players. Compare their average per-round payoffs and plot the cumulative payoff trajectories.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> The normal (strategic) form is the workhorse representation of simultaneous-move games. This chapter introduces payoff matrices, strict and weak dominance, iterated elimination of strictly dominated strategies (IESDS), and the four classic 2x2 games that recur throughout game theory.
+> Simultaneous-move games are commonly represented in normal (strategic) form. The discussion covers payoff matrices, strict and weak dominance, iterated elimination of strictly dominated strategies (IESDS), and the four classic 2x2 games that recur throughout game theory.
 
 
 ## Learning objectives {-}
@@ -15,7 +15,7 @@
 - Distinguish strict dominance from weak dominance and identify dominated strategies.
 - Apply iterated elimination of strictly dominated strategies (IESDS) to simplify games.
 - Recognise and classify the four classic 2x2 games: Prisoner's Dilemma, Stag Hunt, Chicken, and Battle of the Sexes.
-- Implement payoff matrices and dominance checks in R and produce publication-quality figures.
+- Implement payoff matrices in R, assess dominance, and prepare figures of publication quality.
 
 ## Motivation
 
@@ -1038,4 +1038,4 @@ For a rigorous treatment of dominance, IESDS, and the relationship between ratio
 
 5. **Weak dominance and order dependence.** Construct a 3x2 game where eliminating weakly dominated strategies in different orders leads to different surviving strategy profiles. Explain why IESDS (strict) does not suffer from this problem.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

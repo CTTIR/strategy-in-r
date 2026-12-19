@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> A conceptual survey of the CoopGame R package for transferable utility games, followed by from-scratch implementations of the characteristic function, core computation via linear constraints, and the nucleolus, with a three-player production game worked example and simplex visualization.
+> The CoopGame R package is introduced in the context of transferable utility games. The characteristic function, computation of the core by linear constraints, and the nucleolus are implemented from first principles and illustrated using a three-player production game and a simplex visualization.
 
 
 ## Learning objectives {-}
@@ -15,7 +15,7 @@
 - Represent cooperative games via a characteristic function vector using binary coalition encoding.
 - Compute the core of a three-player game by setting up linear inequality constraints in base R.
 - Understand the nucleolus as the allocation minimizing maximum coalition dissatisfaction.
-- Visualize the core as a feasible region on a simplex plot using ggplot2.
+- Use ggplot2 to represent the core as a feasible region on a simplex plot.
 
 ## Motivation
 
@@ -1434,4 +1434,4 @@ Firm B receives the largest share under both solution concepts, reflecting its c
 
 3. **Shrinking the pie.** Change the grand coalition value from 80 to 60, keeping all pair values the same. Recompute the core vertices. Does the core shrink, or does it become empty? If it becomes empty, explain which constraint(s) are violated and why the game becomes unbalanced.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

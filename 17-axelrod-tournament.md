@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> A computational replication of Axelrod's 1980 iterated Prisoner's Dilemma tournament in R, exploring why Tit for Tat won and what it teaches about the evolution of cooperation.
+> Axelrod's 1980 iterated Prisoner's Dilemma tournament is replicated computationally in R to examine why Tit for Tat won and what this result implies for the evolution of cooperation.
 
 
 ## Learning objectives {-}
@@ -48,7 +48,7 @@ Analyzing the tournament results, Axelrod identified four properties shared by t
 1. **Nice** — never the first to defect.
 2. **Retaliatory** — punish defection promptly.
 3. **Forgiving** — return to cooperation after the opponent does.
-4. **Clear** — behavior is predictable, enabling mutual cooperation.
+4. **Clear** — predictable behavior facilitates mutual cooperation.
 
 Tit for Tat exemplifies all four: it never defects first (nice), defects immediately after the opponent does (retaliatory), cooperates immediately when the opponent returns to cooperation (forgiving), and its logic is transparent (clear).
 
@@ -276,4 +276,4 @@ The pattern reveals alternating retaliation: Suspicious TFT defects in round 1, 
 
 3. **Cooperation rate.** Modify `run_match()` to return the cooperation rate (fraction of rounds where both players cooperated) in addition to scores. Which pair of strategies achieves the highest mutual cooperation rate? Which achieves the lowest?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

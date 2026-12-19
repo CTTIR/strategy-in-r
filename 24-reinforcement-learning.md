@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Markov decision processes, the Bellman equation, tabular Q-learning and SARSA from scratch, and the exploration-exploitation trade-off via epsilon-greedy and UCB.
+> Markov decision processes and the Bellman equation are introduced alongside implementations of tabular Q-learning and SARSA from first principles. The exploration-exploitation trade-off is examined using epsilon-greedy and UCB.
 
 
 ## Learning objectives {-}
@@ -398,7 +398,7 @@ Q-learning finds the optimal route because it evaluates the greedy policy (via $
 ## Extensions
 
 - **Function approximation**: For large state spaces, Q-values can be approximated with linear models or neural networks (DQN). Neural network packages are beyond our R toolkit, but the conceptual framework is identical.
-- **Policy gradient methods**: REINFORCE and actor-critic methods directly optimize policy parameters rather than learning value functions.
+- **Policy gradient methods**: REINFORCE and actor-critic methods optimize policy parameters directly rather than learning value functions.
 - **Multi-agent extensions**: \@ref(sec-q-learning) explores what happens when two Q-learners face each other in matrix games — single-agent convergence guarantees break down.
 - **Planning**: Model-based RL (Dyna-Q) combines learned models with Q-learning for faster convergence. See @sutton2018 (Chapters 5-8).
 
@@ -410,4 +410,4 @@ Q-learning finds the optimal route because it evaluates the greedy policy (via $
 
 3. **Discount factor analysis.** Train Q-learning on the 5x5 gridworld with $\gamma \in \{0.5, 0.9, 0.99\}$. Visualize the learned value functions as heatmaps. How does the discount factor affect the value gradient from start to goal?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

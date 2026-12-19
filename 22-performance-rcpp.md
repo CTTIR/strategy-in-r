@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Profiling R code, vectorization strategies, memory-efficient history storage, and when to consider Rcpp — demonstrated on game-theory simulations.
+> Game-theoretic simulations illustrate how to profile R code, apply vectorization strategies, store histories efficiently in memory, and decide when to consider Rcpp.
 
 
 ## Learning objectives {-}
@@ -190,7 +190,7 @@ cat(sprintf("  Loop-based:  %.3f s (sd: %.3f)\n", time_loop$mean, time_loop$sd))
 ```
 
 ```
-#>   Loop-based:  0.203 s (sd: 0.020)
+#>   Loop-based:  0.158 s (sd: 0.014)
 ```
 
 ``` r
@@ -198,7 +198,7 @@ cat(sprintf("  Vectorized:  %.3f s (sd: %.3f)\n", time_vec$mean, time_vec$sd))
 ```
 
 ```
-#>   Vectorized:  0.012 s (sd: 0.008)
+#>   Vectorized:  0.010 s (sd: 0.007)
 ```
 
 ``` r
@@ -206,7 +206,7 @@ cat(sprintf("  Speedup:     %.1fx\n", time_loop$mean / time_vec$mean))
 ```
 
 ```
-#>   Speedup:     16.7x
+#>   Speedup:     15.2x
 ```
 
 ### Verifying correctness
@@ -356,7 +356,7 @@ cat(sprintf("  Total elapsed time: %.3f s\n", t_full["elapsed"]))
 ```
 
 ```
-#>   Total elapsed time: 0.139 s
+#>   Total elapsed time: 0.110 s
 ```
 
 ``` r
@@ -403,7 +403,7 @@ cat(sprintf("  Loop-based time:  %.3f s\n", t_full["elapsed"]))
 ```
 
 ```
-#>   Loop-based time:  0.139 s
+#>   Loop-based time:  0.110 s
 ```
 
 ``` r
@@ -411,7 +411,7 @@ cat(sprintf("  Speedup:          %.1fx\n", t_full["elapsed"] / t_vec["elapsed"])
 ```
 
 ```
-#>   Speedup:          27.8x
+#>   Speedup:          22.0x
 ```
 
 ### Step 3: Memory pre-allocation matters
@@ -474,10 +474,10 @@ for (i in seq_len(nrow(prealloc_df))) {
 ```
 
 ```
-#>   1,000     0.0030    0.0020      1x
-#>   5,000     0.0160    0.0000      Infx
-#>   10,000    0.0640    0.0000      Infx
-#>   20,000    0.2440    0.0010      244x
+#>   1,000     0.0020    0.0020      1x
+#>   5,000     0.0120    0.0000      Infx
+#>   10,000    0.0450    0.0000      Infx
+#>   20,000    0.1740    0.0000      Infx
 ```
 
 The growing vector copies the entire vector on each append, producing $O(n^2)$ total work. Pre-allocation is $O(n)$.
@@ -488,7 +488,7 @@ For the spatial PD, vectorization delivered a large speedup because the core ope
 
 - **Sequential dependencies**: When round $t$'s outcome depends on the order of updates within round $t-1$, you cannot compute all cells simultaneously.
 - **Complex conditionals**: Strategies with multi-step memory require per-agent branching that `ifelse()` cannot cleanly express.
-- **Graph traversal**: Shortest paths and clustering on irregular networks involve queues and visited-node tracking that are inherently sequential.
+- **Graph traversal**: Shortest paths and clustering on irregular networks require queues and tracking of visited nodes, both inherently sequential operations.
 
 In these cases, **Rcpp** lets you write the inner loop in C++ while keeping the R interface. A typical C++ function takes R matrices as input, performs the sequential computation, and returns the result — with 50--200x speedups over R loops.
 
@@ -509,4 +509,4 @@ The decision rule is simple: **vectorize first, Rcpp second**. If the bottleneck
 
 3. **Identify the crossover.** Find the grid size $n$ at which the vectorized version becomes faster than the loop-based version. Plot both timing curves and mark the crossover point.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

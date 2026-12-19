@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 23 Performance Optimization | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Profiling R code, vectorization strategies, memory-efficient history storage, and when to consider Rcpp — demonstrated on game-theory..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Game-theoretic simulations illustrate how to profile R code, apply vectorization strategies, store histories efficiently in memory, and..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 23 Performance Optimization | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-performance-rcpp.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Profiling R code, vectorization strategies, memory-efficient history storage, and when to consider Rcpp — demonstrated on game-theory..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Game-theoretic simulations illustrate how to profile R code, apply vectorization strategies, store histories efficiently in memory, and..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 23 Performance Optimization | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Profiling R code, vectorization strategies, memory-efficient history storage, and when to consider Rcpp — demonstrated on game-theory..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Game-theoretic simulations illustrate how to profile R code, apply vectorization strategies, store histories efficiently in memory, and..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-performance-rcpp.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-performance-rcpp.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>Profiling R code, vectorization strategies, memory-efficient history storage, and when to consider Rcpp — demonstrated on game-theory simulations.</p>
+<p>Game-theoretic simulations illustrate how to profile R code, apply vectorization strategies, store histories efficiently in memory, and decide when to consider Rcpp.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-21">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-21"><i class="fas fa-link"></i></a>
@@ -384,13 +384,13 @@
 <span><span class="va">time_vec</span>  <span class="op">&lt;-</span> <span class="fu">benchmark_fn</span><span class="op">(</span><span class="va">spatial_pd_vectorized</span>, n <span class="op">=</span> <span class="fl">30</span>, rounds <span class="op">=</span> <span class="fl">50</span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Loop-based:  %.3f s (sd: %.3f)\n"</span>, <span class="va">time_loop</span><span class="op">$</span><span class="va">mean</span>, <span class="va">time_loop</span><span class="op">$</span><span class="va">sd</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Loop-based:  0.207 s (sd: 0.015)</code></pre>
+<pre><code>#&gt;   Loop-based:  0.165 s (sd: 0.010)</code></pre>
 <div class="sourceCode" id="cb633"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Vectorized:  %.3f s (sd: %.3f)\n"</span>, <span class="va">time_vec</span><span class="op">$</span><span class="va">mean</span>, <span class="va">time_vec</span><span class="op">$</span><span class="va">sd</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Vectorized:  0.013 s (sd: 0.008)</code></pre>
+<pre><code>#&gt;   Vectorized:  0.011 s (sd: 0.007)</code></pre>
 <div class="sourceCode" id="cb635"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Speedup:     %.1fx\n"</span>, <span class="va">time_loop</span><span class="op">$</span><span class="va">mean</span> <span class="op">/</span> <span class="va">time_vec</span><span class="op">$</span><span class="va">mean</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Speedup:     16.4x</code></pre>
+<pre><code>#&gt;   Speedup:     15.0x</code></pre>
 </div>
 <div class="section level3" id="verifying-correctness" number="23.3.4">
 <h3>
@@ -518,7 +518,7 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <span>  <span class="va">result_full</span> <span class="op">&lt;-</span> <span class="fu">spatial_pd_loop</span><span class="op">(</span>n <span class="op">=</span> <span class="fl">40</span>, rounds <span class="op">=</span> <span class="fl">20</span><span class="op">)</span></span>
 <span><span class="op">}</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Total elapsed time: %.3f s\n"</span>, <span class="va">t_full</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Total elapsed time: 0.138 s</code></pre>
+<pre><code>#&gt;   Total elapsed time: 0.113 s</code></pre>
 <div class="sourceCode" id="cb651"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="st">"  Bottleneck: nested loops over all cells and neighbors for payoff computation.\n"</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;   Bottleneck: nested loops over all cells and neighbors for payoff computation.</code></pre>
@@ -541,10 +541,10 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <pre><code>#&gt;   Vectorized time:  0.005 s</code></pre>
 <div class="sourceCode" id="cb659"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Loop-based time:  %.3f s\n"</span>, <span class="va">t_full</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Loop-based time:  0.138 s</code></pre>
+<pre><code>#&gt;   Loop-based time:  0.113 s</code></pre>
 <div class="sourceCode" id="cb661"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Speedup:          %.1fx\n"</span>, <span class="va">t_full</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span> <span class="op">/</span> <span class="va">t_vec</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Speedup:          27.6x</code></pre>
+<pre><code>#&gt;   Speedup:          22.6x</code></pre>
 </div>
 <div class="section level3" id="step-3-memory-pre-allocation-matters" number="23.4.3">
 <h3>
@@ -593,10 +593,10 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <span>  <span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  %-8s  %-8.4f  %-10.4f  %.0fx\n"</span>,</span>
 <span>              <span class="fu">scales</span><span class="fu">::</span><span class="fu"><a href="https://scales.r-lib.org/reference/comma.html">comma</a></span><span class="op">(</span><span class="va">prealloc_df</span><span class="op">$</span><span class="va">n</span><span class="op">[</span><span class="va">i</span><span class="op">]</span><span class="op">)</span>, <span class="va">prealloc_df</span><span class="op">$</span><span class="va">grow</span><span class="op">[</span><span class="va">i</span><span class="op">]</span>, <span class="va">prealloc_df</span><span class="op">$</span><span class="va">prealloc</span><span class="op">[</span><span class="va">i</span><span class="op">]</span>, <span class="va">sp</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="op">}</span></span></code></pre></div>
-<pre><code>#&gt;   1,000     0.0030    0.0030      1x
-#&gt;   5,000     0.0160    0.0010      16x
-#&gt;   10,000    0.0640    0.0000      Infx
-#&gt;   20,000    0.2460    0.0010      246x</code></pre>
+<pre><code>#&gt;   1,000     0.0030    0.0020      1x
+#&gt;   5,000     0.0120    0.0000      Infx
+#&gt;   10,000    0.0460    0.0000      Infx
+#&gt;   20,000    0.1770    0.0010      177x</code></pre>
 <p>The growing vector copies the entire vector on each append, producing <span class="math inline">\(O(n^2)\)</span> total work. Pre-allocation is <span class="math inline">\(O(n)\)</span>.</p>
 </div>
 <div class="section level3" id="when-to-consider-rcpp" number="23.4.4">
@@ -610,7 +610,7 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <li>
 <strong>Complex conditionals</strong>: Strategies with multi-step memory require per-agent branching that <code><a href="https://rdrr.io/r/base/ifelse.html">ifelse()</a></code> cannot cleanly express.</li>
 <li>
-<strong>Graph traversal</strong>: Shortest paths and clustering on irregular networks involve queues and visited-node tracking that are inherently sequential.</li>
+<strong>Graph traversal</strong>: Shortest paths and clustering on irregular networks require queues and tracking of visited nodes, both inherently sequential operations.</li>
 </ul>
 <p>In these cases, <strong>Rcpp</strong> lets you write the inner loop in C++ while keeping the R interface. A typical C++ function takes R matrices as input, performs the sequential computation, and returns the result — with 50–200x speedups over R loops.</p>
 <p>The decision rule is simple: <strong>vectorize first, Rcpp second</strong>. If the bottleneck can be expressed as matrix operations, do that. Only reach for Rcpp when it cannot.</p>
@@ -639,7 +639,7 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <li><p><strong>Memory scaling.</strong> Modify the spatial PD to store the full grid at each round using (a) a growing list <code>grid_list[[t]] &lt;- grid</code> and (b) a pre-allocated 3D array <code>array(0L, dim = c(n, n, rounds))</code>. Benchmark both for <span class="math inline">\(n = 50\)</span> and 100 rounds.</p></li>
 <li><p><strong>Identify the crossover.</strong> Find the grid size <span class="math inline">\(n\)</span> at which the vectorized version becomes faster than the loop-based version. Plot both timing curves and mark the crossover point.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <div class="chapter-nav">
@@ -869,7 +869,7 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

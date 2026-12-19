@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Strategic interaction on graph structures: adjacency-matrix representations, network generation, best-response dynamics, and cooperation on small-world networks — all implemented without igraph.
+> Strategic interaction on graphs is examined using adjacency-matrix representations, network generation, best-response dynamics, and cooperation on small-world networks. All computations are implemented without igraph.
 
 
 ## Learning objectives {-}
@@ -395,7 +395,7 @@ The small-world network achieves short path lengths (like the random graph) whil
 
 - **Scale-free networks**: @santos2005 showed that cooperation thrives on networks with power-law degree distributions, where highly connected hubs act as cooperation amplifiers.
 - **Coevolution**: When agents can rewire connections — dropping links to defectors, forming links with cooperators — the network and strategies evolve together, dramatically increasing cooperation.
-- **Multiplayer games**: Public goods games on networks replace pairwise PD; the critical synergy factor for cooperation depends on the degree distribution.
+- **Multiplayer games**: In place of pairwise PD, public goods games are played on networks. The critical synergy factor for cooperation depends on the degree distribution.
 - **Spatial PD**: The lattice-based spatial PD (\@ref(sec-spatial-pd)) is a special case where the adjacency matrix encodes a regular grid.
 
 ## Exercises {-}
@@ -406,4 +406,4 @@ The small-world network achieves short path lengths (like the random graph) whil
 
 3. **Best-response vs imitation.** Implement best-response dynamics (each node switches to the payoff-maximizing strategy given current neighbors). Compare cooperation trajectories with imitation dynamics on the same small-world network over 50 rounds.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 8 Repeated Games | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  How repetition transforms strategic interaction. Covers finite and infinite horizon repeated games, discount factors, the folk theorem, and..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The analysis examines how repetition alters strategic interaction. The topics include repeated games with finite and infinite horizons,..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 8 Repeated Games | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-repeated-games.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  How repetition transforms strategic interaction. Covers finite and infinite horizon repeated games, discount factors, the folk theorem, and..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The analysis examines how repetition alters strategic interaction. The topics include repeated games with finite and infinite horizons,..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 8 Repeated Games | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  How repetition transforms strategic interaction. Covers finite and infinite horizon repeated games, discount factors, the folk theorem, and..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  The analysis examines how repetition alters strategic interaction. The topics include repeated games with finite and infinite horizons,..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-repeated-games.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-repeated-games.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>How repetition transforms strategic interaction. Covers finite and infinite horizon repeated games, discount factors, the folk theorem, and trigger strategies including Grim Trigger and Tit-for-Tat, with a worked example showing how cooperation can be sustained in the infinitely repeated Prisoner’s Dilemma.</p>
+<p>The analysis examines how repetition alters strategic interaction. The topics include repeated games with finite and infinite horizons, discount factors, the folk theorem, and trigger strategies including Grim Trigger and Tit-for-Tat. A worked example illustrates how cooperation can be sustained in the infinitely repeated Prisoner’s Dilemma.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-6">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-6"><i class="fas fa-link"></i></a>
@@ -193,7 +193,7 @@
 <li>Distinguish between finitely and infinitely repeated games and explain the role of the discount factor.</li>
 <li>State the folk theorem and characterize the set of feasible and individually rational payoffs.</li>
 <li>Describe Grim Trigger and Tit-for-Tat strategies and derive the conditions under which they sustain cooperation.</li>
-<li>Plot the folk-theorem payoff region for a given stage game in R and verify trigger-strategy equilibria computationally.</li>
+<li>For a given stage game, plot the folk-theorem payoff region in R and verify the trigger-strategy equilibria computationally.</li>
 </ul>
 </div>
 <div class="section level2" id="motivation-6" number="8.1">
@@ -1039,7 +1039,7 @@ Figure 8.1: The set of achievable payoffs under the folk theorem for the Prisone
 <li><p><strong>Three-player repeated game.</strong> Extend the Grim Trigger analysis to a three-player setting where each player can Cooperate or Defect. Cooperation yields 3 to each cooperator; each defector earns <span class="math inline">\(5\)</span> regardless of others’ actions; but if all defect, each earns 1. What is the critical discount factor? <em>(Hint: consider the worst-case deviation.)</em></p></li>
 <li><p><strong>Simulation.</strong> Simulate 1000 rounds of the infinitely repeated PD (with a continuation probability of <span class="math inline">\(\delta = 0.95\)</span> each round) for two Grim Trigger players and two TFT players. Compare their average per-round payoffs and plot the cumulative payoff trajectories.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -1262,7 +1262,7 @@ Figure 8.1: The set of achievable payoffs under the folk theorem for the Prisone
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

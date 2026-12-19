@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Nash bargaining and ultimatum games — axiomatic solutions, alternating-offers models, and computational implementations in R.
+> Axiomatic solutions and alternating-offers models are considered in the context of Nash bargaining and ultimatum games, with computational implementations in R.
 
 
 ## Learning objectives {-}
@@ -48,7 +48,7 @@ Nash [-@nash1950] showed this is the unique solution satisfying four axioms:
 1. **Pareto efficiency** — no feasible outcome makes both players strictly better off.
 2. **Symmetry** — if the problem is symmetric, the solution gives equal payoffs.
 3. **Independence of irrelevant alternatives (IIA)** — removing feasible outcomes that are not chosen does not change the solution.
-4. **Scale invariance** — the solution is invariant to positive affine transformations of utility.
+4. **Scale invariance** — positive affine transformations of utility leave the solution unchanged.
 
 For a linear frontier $u_1 + u_2 = v$ with disagreement point $(0, 0)$, the Nash bargaining solution gives each player $v / 2$ — an equal split.
 
@@ -386,4 +386,4 @@ The more patient firm (lower discount rate) captures a larger share, consistent 
 
 3. **Ultimatum game.** The ultimatum game is a Rubinstein model with one round: Player 1 proposes a split and Player 2 accepts or rejects. Show analytically that the SPE has Player 1 offering the minimal acceptable amount. Then simulate 1,000 ultimatum games where Player 2 rejects offers below a threshold drawn uniformly from $[0, 0.5]$. Plot the proposer's expected payoff as a function of the offer.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

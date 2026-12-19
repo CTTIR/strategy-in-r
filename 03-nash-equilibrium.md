@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Definition, existence, computation, and multiplicity of Nash equilibrium — the central solution concept in non-cooperative game theory.
+> Nash equilibrium is the central solution concept in non-cooperative game theory. The analysis addresses its definition, existence, computation, and multiplicity.
 
 
 ## Learning objectives {-}
@@ -68,7 +68,7 @@ Games can have zero, one, or many pure-strategy equilibria:
 
 - **Matching Pennies** — zero pure, one mixed.
 - **Battle of the Sexes** — two pure, one mixed.
-- **Prisoner's Dilemma** — one pure (Defect, Defect), which is also the unique NE overall.
+- **Prisoner's Dilemma** — the only NE is the pure-strategy equilibrium (Defect, Defect).
 
 When multiple equilibria exist, selecting among them is a separate problem — the **equilibrium selection** problem — addressed by refinements such as subgame perfection (\@ref(sec-extensive-form)), trembling-hand perfection, and risk dominance.
 
@@ -395,4 +395,4 @@ For a comprehensive treatment of Nash equilibrium and its refinements, see @osbo
 
 3. **Best-response plot.** Modify the best-response correspondence code in \@ref(sec-nash-implementation) to plot the correspondences for the game of Chicken (payoffs: (0, 0) for mutual swerve, (−1, 1) and (1, −1) for one swerving, (−5, −5) for neither swerving). How many equilibria does the plot reveal?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

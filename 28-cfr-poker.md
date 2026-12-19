@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Counterfactual regret minimization for imperfect information games: information sets, regret matching, and a full Kuhn Poker implementation in R.
+> Counterfactual regret minimization in imperfect information games is examined using information sets, regret matching, and a complete implementation of Kuhn Poker in R.
 
 
 ## Learning objectives {-}
@@ -332,7 +332,7 @@ for (key in sort(names(result$avg_strategies))) {
 - **Player 1 with Queen**: Always checks. A Queen is a middling hand --- betting risks getting called by a King and would only fold out a Jack that was going to lose anyway.
 - **Player 1 with Jack**: Bluffs (bets) with probability $\alpha \approx 1/3$. This makes Player 2 indifferent between calling and folding with a Queen.
 - **Player 2 with King facing a bet**: Always calls. The King is the best possible hand.
-- **Player 2 with Jack facing a bet**: Always folds. The Jack cannot beat any betting hand.
+- **Player 2 with Jack facing a bet**: Always folds, as the Jack cannot beat any betting hand.
 - **Player 2 with Queen facing a bet**: Calls with probability $1/3$. This makes Player 1 indifferent between bluffing and checking with a Jack.
 
 
@@ -400,4 +400,4 @@ The CFR algorithm converges closely to the known analytical equilibrium. Player 
 
 3. **Iteration budget.** Run CFR for Kuhn Poker with $T \in \{100, 500, 1000, 5000, 10000\}$ iterations. Plot exploitability vs. iteration count on a log-log scale. Does the convergence rate match the theoretical $O(1/\sqrt{T})$ bound?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Tabular Q-learning in matrix games: convergence in coordination games, divergence in zero-sum games, and the rational learning debate.
+> In matrix games, tabular Q-learning is examined with respect to convergence in coordination games, divergence in zero-sum games, and the debate on rational learning.
 
 
 ## Learning objectives {-}
@@ -295,7 +295,7 @@ In Matching Pennies, by contrast, no such convergence occurs — the Q-values ne
 ## Extensions
 
 - **Decaying exploration**: Using $\varepsilon_t = \varepsilon_0 / t$ guarantees convergence in stationary environments but can lock in suboptimal play in non-stationary multi-agent settings.
-- **Win-or-Learn-Fast (WoLF)**: Varies the learning rate based on whether the agent is winning or losing, achieving convergence in a broader class of games.
+- **Win-or-Learn-Fast (WoLF)**: The learning rate varies according to whether the agent is winning or losing, allowing convergence in a broader class of games.
 - **Multi-agent RL** (\@ref(sec-multi-agent-rl)) covers advanced approaches: MADDPG, PSRO, and the challenge of non-stationarity at scale.
 - **Reinforcement learning foundations** (\@ref(sec-reinforcement-learning)) provides the single-agent background that this chapter builds on.
 
@@ -309,4 +309,4 @@ For the theoretical debate on rational learning in games, see @shoham2009 (Chapt
 
 3. **Boltzmann exploration.** Replace $\varepsilon$-greedy action selection with Boltzmann (softmax) exploration: $P(a_i) = \exp(Q(a_i)/\tau) / \sum_{a'} \exp(Q(a')/\tau)$, where $\tau$ is a temperature parameter. Implement this and compare performance in the coordination game with $\varepsilon$-greedy.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 19 The Spatial Prisoner’s Dilemma | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  A computational exploration of Nowak and May’s spatial Prisoner’s Dilemma, showing how local interaction on a lattice allows cooperation to..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  A computational analysis of Nowak and May’s spatial Prisoner’s Dilemma illustrates how local interaction on a lattice allows cooperation to..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 19 The Spatial Prisoner’s Dilemma | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-spatial-pd.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  A computational exploration of Nowak and May’s spatial Prisoner’s Dilemma, showing how local interaction on a lattice allows cooperation to..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  A computational analysis of Nowak and May’s spatial Prisoner’s Dilemma illustrates how local interaction on a lattice allows cooperation to..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 19 The Spatial Prisoner’s Dilemma | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  A computational exploration of Nowak and May’s spatial Prisoner’s Dilemma, showing how local interaction on a lattice allows cooperation to..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  A computational analysis of Nowak and May’s spatial Prisoner’s Dilemma illustrates how local interaction on a lattice allows cooperation to..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-spatial-pd.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-spatial-pd.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>A computational exploration of Nowak and May’s spatial Prisoner’s Dilemma, showing how local interaction on a lattice allows cooperation to survive through cluster formation — even without memory, reciprocity, or reputation.</p>
+<p>A computational analysis of Nowak and May’s spatial Prisoner’s Dilemma illustrates how local interaction on a lattice allows cooperation to persist through cluster formation, even in the absence of memory, reciprocity, or reputation.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-17">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-17"><i class="fas fa-link"></i></a>
@@ -224,7 +224,7 @@
 <li>
 <strong>Grid</strong>: An <span class="math inline">\(N \times N\)</span> lattice with periodic boundary conditions (a torus, so edges wrap around).</li>
 <li>
-<strong>Strategies</strong>: Each cell is either a cooperator (C) or a defector (D).</li>
+<strong>Strategies</strong>: Each cell represents either a cooperator (C) or a defector (D).</li>
 <li>
 <strong>Interaction</strong>: Each cell plays a one-shot PD with each of its eight Moore neighbors and itself (nine games total). The cell’s score is the sum of payoffs from all nine games.</li>
 <li>
@@ -450,7 +450,7 @@ Figure 19.2: Cooperation fraction over 100 generations. After an initial transie
 <li><p><strong>Temptation threshold.</strong> Fix <span class="math inline">\(R = 3\)</span>, <span class="math inline">\(P = 1\)</span>, <span class="math inline">\(S = 0\)</span> and vary <span class="math inline">\(T\)</span> from 3.5 to 8 in increments of 0.5. For each value, run the simulation for 100 generations and record the final cooperation rate. Plot cooperation rate vs. <span class="math inline">\(T\)</span> and identify the approximate threshold where cooperators go extinct. (<em>Hint</em>: modify <code>play_round()</code> to accept custom payoffs.)</p></li>
 <li><p><strong>Initial cluster.</strong> Instead of random initial placement, start with a single <span class="math inline">\(5 \times 5\)</span> block of cooperators in the center of a <span class="math inline">\(30 \times 30\)</span> grid of defectors. Does the cooperator block survive? Grow? How does the outcome depend on <span class="math inline">\(T\)</span>?</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -669,7 +669,7 @@ Figure 19.2: Cooperation fraction over 100 generations. After an initial transie
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

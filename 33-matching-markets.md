@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Two-sided matching: stable matching, the Gale-Shapley deferred acceptance algorithm, strategy-proofness, and implementation in R.
+> Two-sided matching is examined with respect to stability, the Gale-Shapley deferred acceptance algorithm, and strategy-proofness, with an implementation in R.
 
 
 ## Learning objectives {-}
@@ -43,7 +43,7 @@ The **deferred acceptance** algorithm proceeds in rounds:
 1. Each unmatched proposer proposes to the highest-ranked receiver they have not yet proposed to.
 2. Each receiver with multiple proposals holds the most preferred and rejects the rest.
 3. Rejected proposers become unmatched and propose again in the next round.
-4. The algorithm terminates when every proposer is matched (or has been rejected by all receivers).
+4. The algorithm terminates once every proposer is either matched or has been rejected by all receivers.
 
 ::: {.rmdtip}
 **Theorem: Gale-Shapley Properties**
@@ -457,4 +457,4 @@ The hospital-proposing version yields better outcomes for hospitals (lower mean 
 
 3. **Scaling behaviour.** Run the Gale-Shapley algorithm for $n \in \{10, 50, 100, 500, 1000\}$ with random preferences (50 instances each). Record the number of rounds until convergence and plot it against $n$. What is the empirical relationship? Compare to the theoretical bound of $O(n^2)$.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

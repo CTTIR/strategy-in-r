@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 5 Mixed Strategies and the Indifference Principle | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Why rational players sometimes randomize, how the indifference principle pins down mixing probabilities, and how to compute and visualize..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Under which conditions do rational players randomize? The indifference principle is used to determine mixing probabilities, and..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 5 Mixed Strategies and the Indifference Principle | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-mixed-strategies.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Why rational players sometimes randomize, how the indifference principle pins down mixing probabilities, and how to compute and visualize..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Under which conditions do rational players randomize? The indifference principle is used to determine mixing probabilities, and..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 5 Mixed Strategies and the Indifference Principle | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Why rational players sometimes randomize, how the indifference principle pins down mixing probabilities, and how to compute and visualize..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Under which conditions do rational players randomize? The indifference principle is used to determine mixing probabilities, and..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-mixed-strategies.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-mixed-strategies.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>Why rational players sometimes randomize, how the indifference principle pins down mixing probabilities, and how to compute and visualize mixed-strategy Nash equilibria in R.</p>
+<p>Under which conditions do rational players randomize? The indifference principle is used to determine mixing probabilities, and mixed-strategy Nash equilibria are computed and visualized in R.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-3">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-3"><i class="fas fa-link"></i></a>
@@ -193,7 +193,7 @@
 <li>Explain why pure-strategy equilibria sometimes fail to exist and why randomization resolves the problem.</li>
 <li>State and apply the indifference principle: at a mixed Nash equilibrium, each player’s mixture makes every opponent indifferent across the strategies in their support.</li>
 <li>Compute mixed-strategy Nash equilibria for 2x2 games by hand and with <code>solve_2x2_mixed_nash()</code>.</li>
-<li>Visualize expected payoffs as a function of mixing probability and identify the indifference point graphically.</li>
+<li>Plot expected payoffs against the mixing probability and determine the point of indifference graphically.</li>
 </ul>
 </div>
 <div class="section level2" id="motivation-3" number="5.1">
@@ -455,7 +455,7 @@ p \cdot (-1) + (1 - p) \cdot 1 = p \cdot 1 + (1 - p) \cdot (-1)
 <li><p><strong>Rock-Paper-Scissors.</strong> Rock-Paper-Scissors is a 3x3 symmetric zero-sum game. Argue, using the indifference principle, that the unique mixed NE must assign equal probability <span class="math inline">\(\frac{1}{3}\)</span> to each action. (Hint: symmetry means the indifference conditions are identical for all pairs of actions.)</p></li>
 <li><p><strong>Comparative statics.</strong> In a 2x2 game with payoff matrices <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>, suppose we increase <span class="math inline">\(a_{11}\)</span> (Player 1’s payoff when both play action 1) while holding all other entries fixed. Using <a href="sec-mixed-strategies.html#eq:q-star">(5.2)</a>, determine what happens to <span class="math inline">\(q^*\)</span>. Does it increase, decrease, or stay the same? Explain why this result is consistent with the indifference principle — and why it surprises many students.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -676,7 +676,7 @@ p \cdot (-1) + (1 - p) \cdot 1 = p \cdot 1 + (1 - p) \cdot (-1)
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

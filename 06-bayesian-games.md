@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Games of incomplete information where players hold private types and form beliefs about opponents. Covers Bayesian Nash equilibrium, signaling games, and separating versus pooling equilibria with a worked job-market signaling example.
+> In games of incomplete information, players have private types and form beliefs about their opponents. Bayesian Nash equilibrium, signaling games, and the distinction between separating and pooling equilibria are examined using a worked example of job-market signaling.
 
 
 ## Learning objectives {-}
@@ -807,7 +807,7 @@ Bayesian games and signaling models underpin a vast literature in economics and 
 - **Mechanism design** reverses the analysis: instead of solving a given game, the designer chooses the rules to achieve a desired outcome. Auctions (\@ref(sec-nash-equilibrium)) are a leading application.
 - **Cheap talk** games are signaling games where the signal is costless. Equilibrium analysis then focuses on how much information can be credibly communicated.
 - **Dynamic signaling** extends one-shot signaling to repeated interactions, connecting to the folk-theorem results of \@ref(sec-repeated-games).
-- **Refinements** such as the Intuitive Criterion (Cho and Kreps, 1987) restrict off-path beliefs to eliminate implausible pooling equilibria.
+- **Refinements** such as the Intuitive Criterion (Cho and Kreps, 1987) eliminate implausible pooling equilibria by restricting off-path beliefs.
 
 For a thorough treatment of Bayesian games, see @osborne2004 [Chapter 9] and @shoham2009. The original formalization of types and Bayesian equilibrium traces to Harsanyi's foundational work, building on the strategic framework of @von-neumann1944.
 
@@ -823,4 +823,4 @@ For a thorough treatment of Bayesian games, see @osborne2004 [Chapter 9] and @sh
 
 5. **Visualization.** Create a figure showing how the High type's payoff advantage in the separating equilibrium changes as the cost ratio $c_L / c_H$ varies from 1 to 8. At what ratio does the separating equilibrium first become sustainable?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

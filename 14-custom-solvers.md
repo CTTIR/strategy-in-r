@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Lemke-Howson, support enumeration, and fictitious play implemented from scratch in R --- understanding the algorithms behind Nash equilibrium computation by building them yourself.
+> Implementing Lemke-Howson, support enumeration, and fictitious play from first principles in R illustrates the algorithms underlying Nash equilibrium computation.
 
 
 ## Learning objectives {-}
@@ -83,7 +83,7 @@ Fictitious play converges to a Nash equilibrium in the following classes of game
 - Zero-sum games (Robinson, 1951), the class originally studied by @von-neumann1944.
 - Games solvable by iterated strict dominance.
 - $2 \times N$ games.
-- Games with a unique Nash equilibrium that is completely mixed.
+- Games in which the only Nash equilibrium is completely mixed.
 
 However, fictitious play does *not* converge in all games --- Shapley (1964) constructed a $3 \times 3$ counterexample with cycling behaviour [@osborne2004].
 :::
@@ -661,4 +661,4 @@ For the theoretical foundations of equilibrium computation, including the PPAD c
 
 5. **Hybrid solver.** Write a function `hybrid_solver(A, B, exact_threshold = 5)` that uses support enumeration (via the `support_enumeration_general()` function from \@ref(sec-nashpy-reticulate)) when both $m \leq$ `exact_threshold` and $n \leq$ `exact_threshold`, and falls back to fictitious play with 10,000 iterations otherwise. Test your function on random games of sizes 3x3, 5x5, and 10x10. Report timing results and comment on the quality of the fictitious play approximation relative to the exact solution.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

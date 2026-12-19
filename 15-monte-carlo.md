@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Monte Carlo simulation applied to game theory: estimating mixed-strategy payoffs, evaluating extensive-form strategies by sampling terminal nodes, and constructing bootstrap confidence intervals for expected values.
+> Monte Carlo simulation is used to estimate mixed-strategy payoffs, evaluate extensive-form strategies by sampling terminal nodes, and construct bootstrap confidence intervals for expected values.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - Explain why Monte Carlo simulation is useful when analytical solutions to games are intractable or tedious.
 - Implement Monte Carlo estimation of mixed-strategy Nash equilibrium payoffs in R.
 - Construct bootstrap confidence intervals for expected payoffs.
-- Demonstrate convergence of Monte Carlo estimates to analytical values and interpret the rate of convergence.
+- Demonstrate the convergence of Monte Carlo estimates to analytical values and interpret the rate at which they converge.
 
 ## Motivation
 
@@ -890,4 +890,4 @@ The table confirms the $O(1/\sqrt{n})$ convergence: each quadrupling of the samp
 
 3. **Importance sampling.** In the poker game, most deals result in a check (zero payoff) when $k_1$ is high. Implement importance sampling that oversamples deals where Player 1 has a high card, reweighting by the likelihood ratio. Compare the variance of the importance-sampling estimator to the naive estimator at $n = 1{,}000$ samples.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

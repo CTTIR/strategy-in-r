@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Why rational players sometimes randomize, how the indifference principle pins down mixing probabilities, and how to compute and visualize mixed-strategy Nash equilibria in R.
+> Under which conditions do rational players randomize? The indifference principle is used to determine mixing probabilities, and mixed-strategy Nash equilibria are computed and visualized in R.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - Explain why pure-strategy equilibria sometimes fail to exist and why randomization resolves the problem.
 - State and apply the indifference principle: at a mixed Nash equilibrium, each player's mixture makes every opponent indifferent across the strategies in their support.
 - Compute mixed-strategy Nash equilibria for 2x2 games by hand and with `solve_2x2_mixed_nash()`.
-- Visualize expected payoffs as a function of mixing probability and identify the indifference point graphically.
+- Plot expected payoffs against the mixing probability and determine the point of indifference graphically.
 
 ## Motivation
 
@@ -341,4 +341,4 @@ For a thorough treatment of mixed strategies and their properties, consult @osbo
 
 5. **Comparative statics.** In a 2x2 game with payoff matrices $A$ and $B$, suppose we increase $a_{11}$ (Player 1's payoff when both play action 1) while holding all other entries fixed. Using \@ref(eq:q-star), determine what happens to $q^*$. Does it increase, decrease, or stay the same? Explain why this result is consistent with the indifference principle --- and why it surprises many students.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

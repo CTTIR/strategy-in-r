@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 35 Bargaining Theory | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Nash bargaining and ultimatum games — axiomatic solutions, alternating-offers models, and computational implementations in R.  Learning..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Axiomatic solutions and alternating-offers models are considered in the context of Nash bargaining and ultimatum games, with computational..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 35 Bargaining Theory | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-bargaining.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Nash bargaining and ultimatum games — axiomatic solutions, alternating-offers models, and computational implementations in R.  Learning..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Axiomatic solutions and alternating-offers models are considered in the context of Nash bargaining and ultimatum games, with computational..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 35 Bargaining Theory | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Nash bargaining and ultimatum games — axiomatic solutions, alternating-offers models, and computational implementations in R.  Learning..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Axiomatic solutions and alternating-offers models are considered in the context of Nash bargaining and ultimatum games, with computational..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-bargaining.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-bargaining.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>Nash bargaining and ultimatum games — axiomatic solutions, alternating-offers models, and computational implementations in R.</p>
+<p>Axiomatic solutions and alternating-offers models are considered in the context of Nash bargaining and ultimatum games, with computational implementations in R.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-33">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-33"><i class="fas fa-link"></i></a>
@@ -235,7 +235,7 @@
 <li>
 <strong>Independence of irrelevant alternatives (IIA)</strong> — removing feasible outcomes that are not chosen does not change the solution.</li>
 <li>
-<strong>Scale invariance</strong> — the solution is invariant to positive affine transformations of utility.</li>
+<strong>Scale invariance</strong> — positive affine transformations of utility leave the solution unchanged.</li>
 </ol>
 <p>For a linear frontier <span class="math inline">\(u_1 + u_2 = v\)</span> with disagreement point <span class="math inline">\((0, 0)\)</span>, the Nash bargaining solution gives each player <span class="math inline">\(v / 2\)</span> — an equal split.</p>
 </div>
@@ -518,7 +518,7 @@ u_u^* = d_u + \alpha(V - d_f - d_u), \quad u_f^* = d_f + (1-\alpha)(V - d_f - d_
 <li><p><strong>Patience and power.</strong> In the Rubinstein model, suppose Player 1 has <span class="math inline">\(\delta_1 = 0.9\)</span>. Find the value of <span class="math inline">\(\delta_2\)</span> at which the surplus is split equally. Plot Player 1’s share as <span class="math inline">\(\delta_2\)</span> varies from 0.5 to 0.99 and verify your answer graphically.</p></li>
 <li><p><strong>Ultimatum game.</strong> The ultimatum game is a Rubinstein model with one round: Player 1 proposes a split and Player 2 accepts or rejects. Show analytically that the SPE has Player 1 offering the minimal acceptable amount. Then simulate 1,000 ultimatum games where Player 2 rejects offers below a threshold drawn uniformly from <span class="math inline">\([0, 0.5]\)</span>. Plot the proposer’s expected payoff as a function of the offer.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -740,7 +740,7 @@ u_u^* = d_u + \alpha(V - d_f - d_u), \quad u_f^* = d_f + (1-\alpha)(V - d_f - d_
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

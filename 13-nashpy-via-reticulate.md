@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Accessing Python's nashpy library from R via reticulate for Nash equilibrium computation --- conceptual workflow, pure-R support enumeration as an equivalent alternative, and a comparative analysis across canonical games.
+> To compute Nash equilibria, Python's nashpy library can be accessed from R via reticulate. The procedure is described conceptually and compared across canonical games with the equivalent alternative of support enumeration in pure R.
 
 
 ## Learning objectives {-}
@@ -98,7 +98,7 @@ For a two-player game with payoff matrices $A$ (row player) and $B$ (column play
 \end{equation}
 Similarly, the row player's mixture $p$ over $S_1$ must make the column player indifferent across $S_2$.
 
-3. **Check feasibility.** All probabilities must be non-negative and sum to 1. Actions outside the support must not be profitable deviations.
+3. **Check feasibility.** Probabilities must be non-negative and sum to 1. No action outside the support may offer a profitable deviation.
 
 ::: {.rmdnote}
 **Definition: Non-degenerate game**
@@ -636,4 +636,4 @@ The reticulate pattern generalizes beyond nashpy. Any Python game theory library
 
 3. **Three-strategy asymmetric game.** Consider a game where Player 1 has strategies $\{T, M, B\}$ and Player 2 has strategies $\{L, R\}$, with $A = \begin{pmatrix} 3 & 0 \\ 0 & 3 \\ 1 & 1 \end{pmatrix}$ and $B = \begin{pmatrix} 3 & 0 \\ 0 & 3 \\ 2 & 2 \end{pmatrix}$. Find all NE. Explain why the pure-R `support_enumeration()` from `R/solvers.R` cannot handle this game but `support_enumeration_general()` can. Why does no equilibrium assign positive probability to Player 1's strategy $B$?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

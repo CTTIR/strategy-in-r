@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 29 Counterfactual Regret Minimization and Poker | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Counterfactual regret minimization for imperfect information games: information sets, regret matching, and a full Kuhn Poker implementation..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Counterfactual regret minimization in imperfect information games is examined using information sets, regret matching, and a complete..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 29 Counterfactual Regret Minimization and Poker | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-cfr.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Counterfactual regret minimization for imperfect information games: information sets, regret matching, and a full Kuhn Poker implementation..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Counterfactual regret minimization in imperfect information games is examined using information sets, regret matching, and a complete..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 29 Counterfactual Regret Minimization and Poker | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03  Counterfactual regret minimization for imperfect information games: information sets, regret matching, and a full Kuhn Poker implementation..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Counterfactual regret minimization in imperfect information games is examined using information sets, regret matching, and a complete..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-cfr.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-cfr.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>Counterfactual regret minimization for imperfect information games: information sets, regret matching, and a full Kuhn Poker implementation in R.</p>
+<p>Counterfactual regret minimization in imperfect information games is examined using information sets, regret matching, and a complete implementation of Kuhn Poker in R.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-27">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-27"><i class="fas fa-link"></i></a>
@@ -502,7 +502,7 @@ Figure 29.2: Exploitability decreasing over CFR iterations. The average strategy
 <li>
 <strong>Player 2 with King facing a bet</strong>: Always calls. The King is the best possible hand.</li>
 <li>
-<strong>Player 2 with Jack facing a bet</strong>: Always folds. The Jack cannot beat any betting hand.</li>
+<strong>Player 2 with Jack facing a bet</strong>: Always folds, as the Jack cannot beat any betting hand.</li>
 <li>
 <strong>Player 2 with Queen facing a bet</strong>: Calls with probability <span class="math inline">\(1/3\)</span>. This makes Player 1 indifferent between bluffing and checking with a Jack.</li>
 </ul>
@@ -554,7 +554,7 @@ Figure 29.2: Exploitability decreasing over CFR iterations. The average strategy
 <li><p><strong>Regret matching convergence.</strong> Implement regret matching for Rock-Paper-Scissors against a fixed opponent who plays Rock 50%, Paper 30%, Scissors 20%. Plot the strategy evolution over 1000 rounds and verify convergence to the best response.</p></li>
 <li><p><strong>Iteration budget.</strong> Run CFR for Kuhn Poker with <span class="math inline">\(T \in \{100, 500, 1000, 5000, 10000\}\)</span> iterations. Plot exploitability vs. iteration count on a log-log scale. Does the convergence rate match the theoretical <span class="math inline">\(O(1/\sqrt{T})\)</span> bound?</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -775,7 +775,7 @@ Figure 29.2: Exploitability decreasing over CFR iterations. The average strategy
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

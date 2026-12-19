@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 21 Evolutionarily Stable Strategies | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Formalizing evolutionary stability: ESS conditions, computational verification for symmetric games, invasion dynamics, and the..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Evolutionary stability is formalized in terms of ESS conditions. The analysis covers computational verification for symmetric games,..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 21 Evolutionarily Stable Strategies | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-ess.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Formalizing evolutionary stability: ESS conditions, computational verification for symmetric games, invasion dynamics, and the..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Evolutionary stability is formalized in terms of ESS conditions. The analysis covers computational verification for symmetric games,..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 21 Evolutionarily Stable Strategies | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  Formalizing evolutionary stability: ESS conditions, computational verification for symmetric games, invasion dynamics, and the..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Evolutionary stability is formalized in terms of ESS conditions. The analysis covers computational verification for symmetric games,..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-ess.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-ess.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>Formalizing evolutionary stability: ESS conditions, computational verification for symmetric games, invasion dynamics, and the Hawk-Dove-Retaliator game.</p>
+<p>Evolutionary stability is formalized in terms of ESS conditions. The analysis covers computational verification for symmetric games, invasion dynamics, and the Hawk-Dove-Retaliator game.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-19">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-19"><i class="fas fa-link"></i></a>
@@ -636,7 +636,7 @@ Figure 21.2: Basins of attraction in the Hawk-Dove-Retaliator game under replica
 <li>
 <strong>Finite populations</strong>: In finite populations, stochastic effects mean that even ESS populations can be invaded by neutral drift. Nowak et al. <span class="citation">(<a href="references.html#ref-nowak2004">2004</a>)</span> introduced stochastic stability concepts for evolutionary dynamics.</li>
 <li>
-<strong>Multi-population ESS</strong>: When different roles exist (e.g., buyer and seller), the relevant concept is the <strong>asymmetric ESS</strong> analyzed in bimatrix games.</li>
+<strong>Multi-population ESS</strong>: For distinct roles (e.g., buyer and seller), the relevant concept is the <strong>asymmetric ESS</strong> analyzed in bimatrix games.</li>
 <li>
 <strong>Connection to replicator dynamics</strong>: The replicator equation (<a href="sec-replicator-dynamics.html#sec-replicator-dynamics">20</a>) provides the dynamic justification for ESS — every ESS is an asymptotically stable rest point of the replicator dynamics, though the converse is not always true.</li>
 </ul>
@@ -649,7 +649,7 @@ Figure 21.2: Basins of attraction in the Hawk-Dove-Retaliator game under replica
 <li><p><strong>Three-strategy Rock-Paper-Scissors.</strong> Construct the symmetric payoff matrix for RPS with win = 1, loss = -1, draw = 0. Show computationally that no pure strategy is a Nash equilibrium (and hence none is ESS). Then argue from the invasion fitness formula why the uniform mixture <span class="math inline">\((\tfrac{1}{3}, \tfrac{1}{3}, \tfrac{1}{3})\)</span> is not ESS either — it is neutrally stable.</p></li>
 <li><p><strong>Invasion barrier.</strong> For the Hawk-Dove game with <span class="math inline">\(V = 6\)</span> and <span class="math inline">\(C = 10\)</span>, compute the mixed ESS analytically (<span class="math inline">\(p^* = V/C\)</span>). Then write code to find the maximum mutant fraction <span class="math inline">\(\bar{\epsilon}\)</span> at which the incumbent still has a payoff advantage over a pure-Hawk mutant. Plot the advantage curve and mark <span class="math inline">\(\bar{\epsilon}\)</span> on the graph.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -874,7 +874,7 @@ Figure 21.2: Basins of attraction in the Hawk-Dove-Retaliator game under replica
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Inverse game theory: the revelation principle, incentive compatibility, the VCG mechanism, and implementation in R for public goods provision.
+> The analysis of inverse game theory covers the revelation principle, incentive compatibility, and the VCG mechanism, with an implementation in R for the provision of public goods.
 
 
 ## Learning objectives {-}
@@ -406,7 +406,7 @@ The VCG mechanism chooses to build the park (total value $8 + 3 - 2 = 9 > 0$). A
 
 - **Myerson's optimal auction** (\@ref(sec-auctions)) derives the revenue-maximizing mechanism by applying mechanism design to auction settings, introducing virtual valuations and reserve prices.
 - **Budget balance** --- the VCG mechanism generally runs a deficit (total taxes do not cover costs). The AGV (Arrow--d'Aspremont--Gerard-Varet) mechanism achieves budget balance but only satisfies IC in a Bayesian sense.
-- **Combinatorial auctions** extend VCG to settings with multiple items and complementarities, though computational complexity becomes a major concern.
+- **Combinatorial auctions** extend VCG to multiple items with complementarities. Computational complexity then becomes a major concern.
 - For the foundational treatment, see @nisan2007 (Chapters 9--12) and @roth2002 on practical market design.
 
 ## Exercises {-}
@@ -417,4 +417,4 @@ The VCG mechanism chooses to build the park (total value $8 + 3 - 2 = 9 > 0$). A
 
 3. **Manipulation under majority voting.** Construct a 3-agent, 3-outcome example where majority voting leads to a Condorcet cycle (no Condorcet winner), while VCG selects a unique efficient outcome. Implement both mechanisms and show that the VCG outcome maximizes social welfare.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

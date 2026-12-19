@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Principal-agent models, signaling games, and Bayesian trust dynamics for reasoning about AI alignment.
+> Principal-agent models, signaling games, and Bayesian trust dynamics provide a basis for examining AI alignment.
 
 
 ## Learning objectives {-}
@@ -31,7 +31,7 @@ In the standard principal-agent model:
 - The **principal** (human) designs a contract or monitoring scheme and delegates a task.
 - The **agent** (AI) chooses an action that affects both parties' payoffs.
 - **Moral hazard** arises because the principal cannot perfectly observe the agent's action.
-- **Adverse selection** arises because the agent's type (aligned vs. misaligned) is private information.
+- **Adverse selection** arises because information on the agent's type (aligned vs. misaligned) is private.
 
 ### Signaling game
 
@@ -388,4 +388,4 @@ The deceptive misaligned AI is the dangerous case. When a misaligned AI can mimi
 
 3. **Optimal deception.** For the misaligned AI, what is the minimum probability of "looking good" ($p_{\text{good}}^{\text{misaligned}}$) needed to maintain the human's trust above the threshold for all 30 rounds? Find this value numerically by searching over the parameter.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

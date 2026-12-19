@@ -2,7 +2,7 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-11 · Last changed: 2026-11-10*
+*R. Heller · Date: 2026-05-11 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
@@ -28,7 +28,7 @@
 ## Downloads {-}
 
 - A whole-book PDF and EPUB are linked from the navbar.
-- Each chapter page offers the chapter as PDF and EPUB below its title.
+- The PDF and EPUB versions of each chapter are available below the title on the chapter page.
 
 ## How to cite {-}
 

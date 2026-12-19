@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> A conceptual survey of the GameTheory R package for cooperative game theory, followed by from-scratch implementations of the Shapley value, Banzhaf index, and related solution concepts using base R and tidyverse.
+> Following a conceptual overview of the GameTheory R package for cooperative game theory, the Shapley value, Banzhaf index, and related solution concepts are implemented from first principles using base R and tidyverse.
 
 
 ## Learning objectives {-}
@@ -971,7 +971,7 @@ This confirms that Belgium is pivotal in exactly one of the six orderings (where
 
 - **Larger games.** For $n > 10$ players, permutation enumeration becomes infeasible ($n!$ grows super-exponentially). Sampling-based estimators randomly draw permutations and average marginal contributions, yielding Monte Carlo Shapley values with confidence intervals.
 - **The nucleolus** provides a complementary solution concept that minimizes the maximum excess (dissatisfaction) of any coalition. We implement it in \@ref(sec-coopgame-package) using linear programming techniques.
-- **Network games** extend cooperative games by restricting which coalitions can form based on a communication graph.
+- **Network games** extend cooperative games by using a communication graph to define which coalitions can form.
 - **Non-transferable utility (NTU) games** relax the assumption that utility can be freely transferred among coalition members, leading to concepts such as the NTU Shapley value.
 
 ## Exercises {-}
@@ -982,4 +982,4 @@ This confirms that Belgium is pivotal in exactly one of the six orderings (where
 
 3. **Monte Carlo Shapley.** For larger games, exact computation is infeasible. Write a function `shapley_monte_carlo(v, n, num_samples)` that estimates the Shapley value by randomly sampling `num_samples` permutations (using `sample()`). Test it on the game $[4;\; 3, 1, 1]$ and plot how the estimates converge to the exact values as `num_samples` increases from 100 to 10,000.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Solutions to end-of-chapter exercises.
+> Solutions are provided for the exercises at the end of each chapter.
 
 
 This appendix provides brief solution sketches for selected exercises from Part I (Chapters 1--8). The goal is to offer enough guidance to check your reasoning without removing the learning opportunity. Full, runnable solutions are available in the book's online repository.

@@ -2,7 +2,7 @@
 title: "Strategy in R"
 subtitle: "Game Theory, Simulation, and Machine Intelligence"
 author: "Raban Heller"
-date: "2026-12-18"
+date: "2026-12-19"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib, packages.bib]
@@ -19,7 +19,7 @@ cover-image: "images/cover.png"
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-11 · Last changed: 2026-11-10*
+*R. Heller · Date: 2026-05-11 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
@@ -42,7 +42,7 @@ The book is for graduate students, researchers, and practitioners with working R
 - **Reading paths.** Front-to-back works; theorists can skim Parts II–IV; R programmers can dip into Parts II–IV and refer back to Part I as needed.
 - **Code lives** under `R/` (helpers, theme, solvers) and `python/` (CFR, deep RL via `reticulate`); example data under `data/`. Every chapter is rebuildable in isolation: `bookdown::preview_chapter("12-gtree-package.Rmd")`.
 - **Per-chapter downloads.** Each chapter page offers the chapter as PDF and EPUB below its title.
-- **Whole-book downloads.** The PDF and EPUB are linked from the navbar's Download menu.
+- **Whole-book downloads.** The Download menu in the navigation bar provides links to the PDF and EPUB.
 - **Corrections and suggestions** go to the [issue tracker](https://github.com/CTTIR/strategy-in-r/issues).
 
 ## License {-}

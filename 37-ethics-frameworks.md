@@ -2,11 +2,11 @@
 
 <!-- page-provenance:start -->
 ::: {.page-provenance}
-*R. Heller · Date: 2026-05-08 · Last changed: 2026-11-03*
+*R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19*
 :::
 <!-- page-provenance:end -->
 
-> Consequentialism, deontology, and virtue ethics applied to AI decisions, with formal social welfare functions for resource allocation.
+> Consequentialism, deontology, and virtue ethics are applied to AI decisions. Formal social welfare functions are used to examine resource allocation.
 
 
 ## Learning objectives {-}
@@ -14,7 +14,7 @@
 - Distinguish consequentialist, deontological, and virtue-ethics perspectives on strategic AI decisions.
 - Formalize utilitarian, Rawlsian, and Nash social welfare functions and compute their optima.
 - Implement and compare welfare criteria for multi-agent resource allocation in R.
-- Identify Pareto-efficient allocations and locate welfare-maximizing points on the Pareto frontier.
+- Identify Pareto-efficient allocations and determine which points on the Pareto frontier maximize welfare.
 
 ## Motivation
 
@@ -328,4 +328,4 @@ for (lbl in c("Utilitarian", "Rawlsian", "Nash")) {
 
 3. **Leximin refinement.** The Rawlsian criterion only considers the worst-off agent. Implement the *leximin* refinement, which first maximizes the minimum utility, then (among allocations achieving this maximum) maximizes the second-lowest utility, and so on. Does leximin ever differ from plain maximin in the three-agent example?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

@@ -7,16 +7,16 @@
 <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <title>Chapter 11 The GameTheory Package | Strategy in R</title>
 <meta content="Raban Heller" name="author"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  A conceptual survey of the GameTheory R package for cooperative game theory, followed by from-scratch implementations of the Shapley value,..." name="description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Following a conceptual overview of the GameTheory R package for cooperative game theory, the Shapley value, Banzhaf index, and related..." name="description"/>
 <meta content="bookdown 0.48 with bs4_book()" name="generator"/>
 <meta content="Chapter 11 The GameTheory Package | Strategy in R" property="og:title"/>
 <meta content="book" property="og:type"/>
 <meta content="https://cttir.github.io/strategy-in-r/sec-gametheory-package.html" property="og:url"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" property="og:image"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  A conceptual survey of the GameTheory R package for cooperative game theory, followed by from-scratch implementations of the Shapley value,..." property="og:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Following a conceptual overview of the GameTheory R package for cooperative game theory, the Shapley value, Banzhaf index, and related..." property="og:description"/>
 <meta content="summary" name="twitter:card"/>
 <meta content="Chapter 11 The GameTheory Package | Strategy in R" name="twitter:title"/>
-<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11  A conceptual survey of the GameTheory R package for cooperative game theory, followed by from-scratch implementations of the Shapley value,..." name="twitter:description"/>
+<meta content="R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19  Following a conceptual overview of the GameTheory R package for cooperative game theory, the Shapley value, Banzhaf index, and related..." name="twitter:description"/>
 <meta content="https://cttir.github.io/strategy-in-r/images/cover.png" name="twitter:image"/>
 <!-- JS --><script crossorigin="anonymous" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js"></script><script crossorigin="anonymous" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
 <link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet"/>
@@ -180,11 +180,11 @@
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-gametheory-package.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-gametheory-package.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
 <!-- page-provenance:start -->
 <div class="page-provenance">
-<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-05-11</em></p>
+<p><em>R. Heller · Date: 2026-05-08 · Last changed: 2026-12-19</em></p>
 </div>
 <!-- page-provenance:end -->
 <blockquote>
-<p>A conceptual survey of the GameTheory R package for cooperative game theory, followed by from-scratch implementations of the Shapley value, Banzhaf index, and related solution concepts using base R and tidyverse.</p>
+<p>Following a conceptual overview of the GameTheory R package for cooperative game theory, the Shapley value, Banzhaf index, and related solution concepts are implemented from first principles using base R and tidyverse.</p>
 </blockquote>
 <div class="section level2 unnumbered" id="learning-objectives-9">
 <h2>Learning objectives<a aria-label="anchor" class="anchor" href="#learning-objectives-9"><i class="fas fa-link"></i></a>
@@ -1083,7 +1083,7 @@ Figure 11.1: Shapley values and normalized Banzhaf indices for three different w
 <li>
 <strong>The nucleolus</strong> provides a complementary solution concept that minimizes the maximum excess (dissatisfaction) of any coalition. We implement it in <a href="sec-coopgame-package.html#sec-coopgame-package">12</a> using linear programming techniques.</li>
 <li>
-<strong>Network games</strong> extend cooperative games by restricting which coalitions can form based on a communication graph.</li>
+<strong>Network games</strong> extend cooperative games by using a communication graph to define which coalitions can form.</li>
 <li>
 <strong>Non-transferable utility (NTU) games</strong> relax the assumption that utility can be freely transferred among coalition members, leading to concepts such as the NTU Shapley value.</li>
 </ul>
@@ -1096,7 +1096,7 @@ Figure 11.1: Shapley values and normalized Banzhaf indices for three different w
 <li><p><strong>Four-player voting.</strong> Consider the weighted voting game <span class="math inline">\([6;\; 4, 3, 2, 1]\)</span>. Compute the Shapley value and normalized Banzhaf index for all four players using the functions from <a href="sec-gametheory-package.html#sec-gametheory-impl">11.3</a>. Which player has zero power according to both indices? Explain why intuitively.</p></li>
 <li><p><strong>Monte Carlo Shapley.</strong> For larger games, exact computation is infeasible. Write a function <code>shapley_monte_carlo(v, n, num_samples)</code> that estimates the Shapley value by randomly sampling <code>num_samples</code> permutations (using <code><a href="https://rdrr.io/r/base/sample.html">sample()</a></code>). Test it on the game <span class="math inline">\([4;\; 3, 1, 1]\)</span> and plot how the estimates converge to the exact values as <code>num_samples</code> increases from 100 to 10,000.</p></li>
 </ol>
-<p>Solutions appear in <a href="sec-solutions.html#sec-solutions">D</a>.</p>
+<p>For solutions, see <a href="sec-solutions.html#sec-solutions">D</a>.</p>
 </div>
 </div>
 <button aria-label="Colour mode" hidden="" id="mode-switch" type="button"></button>
@@ -1319,7 +1319,7 @@ Figure 11.1: Shapley values and normalized Banzhaf indices for three different w
 </div> <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-18.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>
