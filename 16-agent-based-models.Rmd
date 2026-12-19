@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Building agent-based models where heterogeneous agents play games, reproduce proportional to fitness, and evolve strategies over generations — illustrated with the Hawk-Dove game.
+> The Hawk-Dove game illustrates the construction of agent-based models in which heterogeneous agents play games, reproduce in proportion to fitness, and evolve strategies over successive generations.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -16,7 +16,7 @@ source(here::here("R", "_common.R"))
 - Contrast the agent-based modeling paradigm with analytical equilibrium analysis.
 - Implement a population of agents with heterogeneous strategies that interact through pairwise games.
 - Model evolutionary pressure via fitness-proportional reproduction and mutation.
-- Simulate the Hawk-Dove game and interpret the emergent strategy frequencies in terms of the evolutionarily stable strategy.
+- Simulate the Hawk-Dove game and interpret the resulting strategy frequencies in relation to the evolutionarily stable strategy.
 
 ## Motivation
 
@@ -333,4 +333,4 @@ Higher mutation rates increase the variance around the ESS — agents are more f
 
 3. **Stag Hunt dynamics.** Replace the Hawk-Dove payoff matrix with the Stag Hunt: mutual cooperation (Stag, Stag) yields 4 each, mutual defection (Hare, Hare) yields 2 each, and miscoordination yields 0 for the Stag player and 2 for the Hare player. Run the ABM from initial cooperation frequencies of 0.3, 0.5, and 0.8. Does the population always converge to the same equilibrium? Explain in terms of the game's two Nash equilibria.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

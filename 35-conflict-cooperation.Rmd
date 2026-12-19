@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Applying game theory to international relations and social dilemmas — Chicken, Stag Hunt, Schelling focal points, and arms race dynamics.
+> Applications of game theory to international relations and social dilemmas include Chicken, Stag Hunt, Schelling focal points, and arms race dynamics.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -16,7 +16,7 @@ source(here::here("R", "_common.R"))
 - Formulate the Chicken game and Stag Hunt as strategic-form games, and identify their Nash equilibria.
 - Explain Schelling focal points and why coordination can succeed without communication.
 - Model an arms race as an iterated Prisoner's Dilemma and analyze how strategy choice affects long-run payoffs.
-- Simulate cooperation and defection dynamics under varying risk-dominance conditions in R.
+- Simulate the dynamics of cooperation and defection in R under different conditions of risk dominance.
 
 ## Motivation
 
@@ -290,4 +290,4 @@ cat(sprintf("Both sides would prefer mutual accommodation (3, 3).\n"))
 
 3. **Arms race tournament.** Implement a round-robin tournament among four strategies: Always Cooperate, Always Defect, Tit-for-Tat, and Grim Trigger. Each pair plays 100 rounds of the iterated PD. Compute total payoffs for each strategy and rank them. Which strategy wins? Does this match Axelrod's tournament results?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

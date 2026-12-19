@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Fairness definitions, impossibility results, and the accuracy-fairness trade-off implemented as a multi-stakeholder game.
+> A multi-stakeholder game is used to implement definitions of fairness, impossibility results, and the accuracy-fairness trade-off.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -76,7 +76,7 @@ We can frame fairness as a game between stakeholders:
 
 - **Group A and Group B** each want high accuracy and non-discriminatory treatment.
 - **The bank** wants maximum predictive accuracy (profit).
-- **The regulator** wants a fairness constraint satisfied.
+- **The regulator** seeks to ensure that a fairness constraint is satisfied.
 
 The Pareto frontier of this game traces out the achievable accuracy-fairness trade-offs. Moving along the frontier involves sacrificing accuracy for fairness or vice versa.
 
@@ -318,4 +318,4 @@ cat(sprintf("\nAccuracy drop: %.3f -> %.3f\n",
 
 3. **Threshold adjustment.** Instead of retraining, implement a post-processing approach: keep the unconstrained model but use different classification thresholds for each group to achieve demographic parity. Compare the accuracy of this approach to the penalty-based method at the same fairness level.
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

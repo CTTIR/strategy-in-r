@@ -6,7 +6,7 @@
 :::
 <!-- page-provenance:end -->
 
-> Players, actions, payoffs, and information — the four building blocks that turn any strategic situation into a formal game. This chapter introduces the modeling stance of game theory, walks through canonical examples such as the Prisoner's Dilemma, coordination, and zero-sum games, and implements a reusable payoff-matrix visualization in R.
+> A strategic situation is formalized as a game by specifying four components, namely the players, actions, payoffs, and information. The modeling approach of game theory is illustrated using canonical examples such as the Prisoner's Dilemma, coordination, and zero-sum games. A reusable visualization of the payoff matrix is implemented in R.
 ```{r, setup, include=FALSE}
 source(here::here("R", "_common.R"))
 ```
@@ -19,7 +19,7 @@ After completing this chapter you will be able to:
 - Explain why a situation qualifies as a "strategic interaction" rather than a simple decision problem.
 - Represent a simultaneous-move game as a payoff matrix and interpret its entries.
 - Construct and visualize payoff matrices for classic 2x2 games in R.
-- Distinguish between zero-sum, coordination, and social-dilemma games by inspecting their payoff structure.
+- Distinguish zero-sum, coordination, and social-dilemma games on the basis of their payoff structures.
 
 ## Motivation
 
@@ -209,4 +209,4 @@ The compact representation we built in R --- the `make_payoff_df()` function and
 
 5. **Reading the literature.** Read the first two pages of @nash1950. In your own words, state Nash's definition of an equilibrium point. How does it relate to the concept of a dominant-strategy outcome in the Prisoner's Dilemma?
 
-Solutions appear in \@ref(sec-solutions).
+For solutions, see \@ref(sec-solutions).

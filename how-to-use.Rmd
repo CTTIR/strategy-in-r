@@ -28,7 +28,7 @@
 ## Downloads {-}
 
 - A whole-book PDF and EPUB are linked from the navbar.
-- Each chapter page offers the chapter as PDF and EPUB below its title.
+- The PDF and EPUB versions of each chapter are available below the title on the chapter page.
 
 ## How to cite {-}
 
