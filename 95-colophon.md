@@ -20,11 +20,11 @@
 ```
 
 ```
-#>   Build date: 2026-12-19
+#>   Build date: 2026-12-21
 ```
 
 ```
-#>   Commit:   79c398b
+#>   Commit:   5fac5bc
 ```
 
 LLM assistance (Chat AI from KISSKI/GWDG, plus a self-hosted Mistral Small via Ollama/`ollamar`) was used for copyediting, formatting, and scaffolding tasks only — see Acknowledgments.
@@ -43,7 +43,7 @@ LLM assistance (Chat AI from KISSKI/GWDG, plus a self-hosted Mistral Small via O
 #>  collate  C.UTF-8
 #>  ctype    C.UTF-8
 #>  tz       UTC
-#>  date     2026-12-19
+#>  date     2026-12-21
 #>  pandoc   3.8.3 @ /opt/hostedtoolcache/pandoc/3.8.3/x64/ (via rmarkdown)
 #>  quarto   NA
 #> 
