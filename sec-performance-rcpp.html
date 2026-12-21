@@ -47,7 +47,7 @@
       }
     }
     </style>
-<script data-domain="cttir.github.io/strategy-in-r" defer="" src="https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js"></script><script crossorigin="anonymous" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js"></script><script crossorigin="anonymous" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js"></script><!-- CSS --><style type="text/css">
+<script data-domain="cttir.github.io/strategy-in-r" defer="" src="https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js"></script><script defer="" referrerpolicy="no-referrer" src="https://analytics.hellebo.de/reading/v1.js"></script><script crossorigin="anonymous" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js"></script><script crossorigin="anonymous" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js"></script><!-- CSS --><style type="text/css">
     
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   </style>
@@ -88,7 +88,7 @@
 @media(max-width:500px){.book-downloads--unified{gap:12px;padding:12px!important;}.book-downloads--unified .book-download-group{width:100%;}.book-downloads--unified .book-download-label{min-width:92px;}}
 @media print{.book-downloads--unified{display:none!important;}}
 </style></head>
-<body data-spy="scroll" data-target="#toc">
+<body data-spy="scroll" data-target="#toc"><noscript data-reading="https://cttir.github.io/strategy-in-r/sec-performance-rcpp.html"><img src="https://vg09.met.vgwort.de/na/1284cfca198f4a009df6147bc3043378" width="1" height="1" alt="" loading="eager" fetchpriority="high" style="position:absolute!important;left:-9999px;top:0;width:1px;height:1px" referrerpolicy="strict-origin-when-cross-origin"></noscript><script data-reading-load>(function(){var n=document.currentScript.previousElementSibling,t=document.createElement("template");t.innerHTML=n.textContent;var img=t.content.querySelector("img");if(location.href.split("#")[0]===n.dataset.reading){img.referrerPolicy="no-referrer-when-downgrade";}n.after(img);})();</script>
 <div class="container-fluid">
 <div class="row">
 <header class="col-sm-12 col-lg-3 sidebar sidebar-book"><a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
@@ -174,7 +174,7 @@
 </div>
 </nav>
 </div>
-</header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><noscript data-reading="https://cttir.github.io/strategy-in-r/sec-performance-rcpp.html"><img src="https://vg09.met.vgwort.de/na/1284cfca198f4a009df6147bc3043378" width="1" height="1" alt="" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></noscript><script data-reading-load>(function(){var n=document.currentScript.previousElementSibling,t=document.createElement("template");t.innerHTML=n.textContent;var img=t.content.querySelector("img");if(location.href.split("#")[0]===n.dataset.reading){img.referrerPolicy="no-referrer-when-downgrade";}n.after(img);})();</script><div class="section level1" id="sec-performance-rcpp" number="23">
+</header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><div class="section level1" id="sec-performance-rcpp" number="23">
 <h1>
 <span class="header-section-number">23</span> Performance Optimization<a aria-label="anchor" class="anchor" href="#sec-performance-rcpp"><i class="fas fa-link"></i></a>
 </h1><nav aria-label="Book and chapter downloads" class="book-downloads book-downloads--unified"><div class="book-download-group"><span class="book-download-label">Entire book</span><a aria-label="Download entire book as PDF" download="" href="strategy-in-r.pdf" title="Download entire book as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download entire book as EPUB" download="" href="strategy-in-r.epub" title="Download entire book as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div><div class="book-download-group"><span class="book-download-label">This chapter</span><a aria-label="Download this chapter as PDF" download="" href="downloads/chapters/sec-performance-rcpp.pdf" title="Download this chapter as PDF"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M14 2H5v20h14V7z"></path><path d="M14 2v6h5M8 13h8M8 17h6"></path></svg><span>PDF</span></a><a aria-label="Download this chapter as EPUB" download="" href="downloads/chapters/sec-performance-rcpp.epub" title="Download this chapter as EPUB"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M3 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H3zM21 4h-5a3 3 0 0 0-3 3v14a3 3 0 0 1 3-3h5z"></path></svg><span>EPUB</span></a></div></nav>
@@ -384,13 +384,13 @@
 <span><span class="va">time_vec</span>  <span class="op">&lt;-</span> <span class="fu">benchmark_fn</span><span class="op">(</span><span class="va">spatial_pd_vectorized</span>, n <span class="op">=</span> <span class="fl">30</span>, rounds <span class="op">=</span> <span class="fl">50</span><span class="op">)</span></span>
 <span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Loop-based:  %.3f s (sd: %.3f)\n"</span>, <span class="va">time_loop</span><span class="op">$</span><span class="va">mean</span>, <span class="va">time_loop</span><span class="op">$</span><span class="va">sd</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Loop-based:  0.211 s (sd: 0.017)</code></pre>
+<pre><code>#&gt;   Loop-based:  0.226 s (sd: 0.018)</code></pre>
 <div class="sourceCode" id="cb633"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Vectorized:  %.3f s (sd: %.3f)\n"</span>, <span class="va">time_vec</span><span class="op">$</span><span class="va">mean</span>, <span class="va">time_vec</span><span class="op">$</span><span class="va">sd</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Vectorized:  0.012 s (sd: 0.008)</code></pre>
+<pre><code>#&gt;   Vectorized:  0.015 s (sd: 0.010)</code></pre>
 <div class="sourceCode" id="cb635"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Speedup:     %.1fx\n"</span>, <span class="va">time_loop</span><span class="op">$</span><span class="va">mean</span> <span class="op">/</span> <span class="va">time_vec</span><span class="op">$</span><span class="va">mean</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Speedup:     17.0x</code></pre>
+<pre><code>#&gt;   Speedup:     15.3x</code></pre>
 </div>
 <div class="section level3" id="verifying-correctness" number="23.3.4">
 <h3>
@@ -518,7 +518,7 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <span>  <span class="va">result_full</span> <span class="op">&lt;-</span> <span class="fu">spatial_pd_loop</span><span class="op">(</span>n <span class="op">=</span> <span class="fl">40</span>, rounds <span class="op">=</span> <span class="fl">20</span><span class="op">)</span></span>
 <span><span class="op">}</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Total elapsed time: %.3f s\n"</span>, <span class="va">t_full</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Total elapsed time: 0.138 s</code></pre>
+<pre><code>#&gt;   Total elapsed time: 0.159 s</code></pre>
 <div class="sourceCode" id="cb651"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="st">"  Bottleneck: nested loops over all cells and neighbors for payoff computation.\n"</span><span class="op">)</span></span></code></pre></div>
 <pre><code>#&gt;   Bottleneck: nested loops over all cells and neighbors for payoff computation.</code></pre>
@@ -538,13 +538,13 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/Random.html">set.seed</a></span><span class="op">(</span><span class="fl">42</span><span class="op">)</span></span>
 <span><span class="va">t_vec</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/system.time.html">system.time</a></span><span class="op">(</span><span class="va">result_vec</span> <span class="op">&lt;-</span> <span class="fu">spatial_pd_vectorized</span><span class="op">(</span>n <span class="op">=</span> <span class="fl">40</span>, rounds <span class="op">=</span> <span class="fl">20</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Vectorized time:  %.3f s\n"</span>, <span class="va">t_vec</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Vectorized time:  0.005 s</code></pre>
+<pre><code>#&gt;   Vectorized time:  0.006 s</code></pre>
 <div class="sourceCode" id="cb659"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Loop-based time:  %.3f s\n"</span>, <span class="va">t_full</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Loop-based time:  0.138 s</code></pre>
+<pre><code>#&gt;   Loop-based time:  0.159 s</code></pre>
 <div class="sourceCode" id="cb661"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  Speedup:          %.1fx\n"</span>, <span class="va">t_full</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span> <span class="op">/</span> <span class="va">t_vec</span><span class="op">[</span><span class="st">"elapsed"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
-<pre><code>#&gt;   Speedup:          27.6x</code></pre>
+<pre><code>#&gt;   Speedup:          26.5x</code></pre>
 </div>
 <div class="section level3" id="step-3-memory-pre-allocation-matters" number="23.4.3">
 <h3>
@@ -593,10 +593,10 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <span>  <span class="fu"><a href="https://rdrr.io/r/base/cat.html">cat</a></span><span class="op">(</span><span class="fu"><a href="https://rdrr.io/r/base/sprintf.html">sprintf</a></span><span class="op">(</span><span class="st">"  %-8s  %-8.4f  %-10.4f  %.0fx\n"</span>,</span>
 <span>              <span class="fu">scales</span><span class="fu">::</span><span class="fu"><a href="https://scales.r-lib.org/reference/comma.html">comma</a></span><span class="op">(</span><span class="va">prealloc_df</span><span class="op">$</span><span class="va">n</span><span class="op">[</span><span class="va">i</span><span class="op">]</span><span class="op">)</span>, <span class="va">prealloc_df</span><span class="op">$</span><span class="va">grow</span><span class="op">[</span><span class="va">i</span><span class="op">]</span>, <span class="va">prealloc_df</span><span class="op">$</span><span class="va">prealloc</span><span class="op">[</span><span class="va">i</span><span class="op">]</span>, <span class="va">sp</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="op">}</span></span></code></pre></div>
-<pre><code>#&gt;   1,000     0.0030    0.0020      1x
-#&gt;   5,000     0.0160    0.0010      16x
-#&gt;   10,000    0.0650    0.0010      65x
-#&gt;   20,000    0.2500    0.0010      250x</code></pre>
+<pre><code>#&gt;   1,000     0.0040    0.0030      1x
+#&gt;   5,000     0.0190    0.0010      19x
+#&gt;   10,000    0.0740    0.0010      74x
+#&gt;   20,000    0.2900    0.0000      Infx</code></pre>
 <p>The growing vector copies the entire vector on each append, producing <span class="math inline">\(O(n^2)\)</span> total work. Pre-allocation is <span class="math inline">\(O(n)\)</span>.</p>
 </div>
 <div class="section level3" id="when-to-consider-rcpp" number="23.4.4">
@@ -869,7 +869,7 @@ Figure 23.2: Scaling behavior of loop-based vs vectorized spatial PD as grid siz
 <!-- .container -->
 <footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
 <div class="col-12 col-md-6 mt-3">
-<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-19.</p>
+<p>"<strong>Strategy in R</strong>: Game Theory, Simulation, and Machine Intelligence" was written by Raban Heller. It was last built on 2026-12-21.</p>
 </div>
 <div class="col-12 col-md-6 mt-3">
 <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>

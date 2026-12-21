@@ -24,7 +24,7 @@
 ```
 
 ```
-#>   Commit:   5fac5bc
+#>   Commit:   8fbf842
 ```
 
 LLM assistance (Chat AI from KISSKI/GWDG, plus a self-hosted Mistral Small via Ollama/`ollamar`) was used for copyediting, formatting, and scaffolding tasks only — see Acknowledgments.

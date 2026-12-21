@@ -2,7 +2,7 @@
 title: "Strategy in R"
 subtitle: "Game Theory, Simulation, and Machine Intelligence"
 author: "Raban Heller"
-date: "2026-12-19"
+date: "2026-12-21"
 site: bookdown::bookdown_site
 documentclass: book
 bibliography: [book.bib, packages.bib]
