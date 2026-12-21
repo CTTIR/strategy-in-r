@@ -1,20 +1,14 @@
-<p align="center"><a href="https://cttir.github.io/strategy-in-r/"><img src="images/cover.png" alt="Strategy in R cover" width="280"></a></p>
-
 # Strategy in R
+
+<p align="center">
+  <a href="https://cttir.github.io/strategy-in-r/"><img src="images/cover.png" alt="Strategy in R cover" width="184"></a>
+</p>
 
 *Game Theory, Simulation, and Machine Intelligence*
 
-A free, open-source book by **Raban Heller**.
+[Read online](https://cttir.github.io/strategy-in-r/) · [PDF](https://cttir.github.io/strategy-in-r/strategy-in-r.pdf) · [EPUB](https://cttir.github.io/strategy-in-r/strategy-in-r.epub) · [All CTTIR books](https://cttir.github.io/website/books/)
 
-## Read it online
-
-📖 **<https://cttir.github.io/strategy-in-r/>**
-
-## Download
-
-- 📄 [Whole book (PDF)](https://cttir.github.io/strategy-in-r/strategy-in-r.pdf)
-- 📚 [EPUB](https://cttir.github.io/strategy-in-r/strategy-in-r.epub)
-- 📑 Per-chapter PDF and EPUB: offered below each chapter’s title on the website.
+By **Raban Heller**
 
 ## What this book covers
 
