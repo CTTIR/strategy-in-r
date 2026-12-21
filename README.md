@@ -6,7 +6,7 @@
 
 *Game Theory, Simulation, and Machine Intelligence*
 
-[Read online](https://cttir.github.io/strategy-in-r/) · [PDF](https://cttir.github.io/strategy-in-r/strategy-in-r.pdf) · [EPUB](https://cttir.github.io/strategy-in-r/strategy-in-r.epub) · [All CTTIR books](https://cttir.github.io/website/books/)
+[Read online](https://cttir.github.io/strategy-in-r/) · [PDF](https://cttir.github.io/strategy-in-r/strategy-in-r.pdf) · [EPUB](https://cttir.github.io/strategy-in-r/strategy-in-r.epub) · [All CTTIR books](https://cttir.github.io/website/books/) · [Public data in R](public-data/)
 
 By **Raban Heller**
 
